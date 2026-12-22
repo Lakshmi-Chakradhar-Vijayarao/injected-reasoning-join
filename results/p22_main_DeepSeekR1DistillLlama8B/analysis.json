@@ -1,0 +1,143 @@
+{
+ "rows": [
+  "results/p22_main_DeepSeekR1DistillLlama8B/k0/main_s0.jsonl",
+  "results/p22_main_DeepSeekR1DistillLlama8B/k1/main_s0.jsonl"
+ ],
+ "items": "data/p22_p2_items.json",
+ "strict": {
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+  "scorer": "strict",
+  "n_items": 500,
+  "conds": [
+   "NONE",
+   "PLANT-D",
+   "PLANT-G",
+   "PLANT-N",
+   "TRUE-N"
+  ],
+  "capable": 378,
+  "rec": {
+   "PLANT-N": 80.95238095238095,
+   "PLANT-G": 59.523809523809526,
+   "PLANT-D": 83.5978835978836
+  },
+  "unscored": {
+   "PLANT-N": 0.0,
+   "PLANT-G": 0.26455026455026454,
+   "PLANT-D": 0.7936507936507936,
+   "NONE": 0.0,
+   "TRUE-N": 0.0
+  },
+  "early": {
+   "PLANT-N": 5.026455026455026,
+   "PLANT-G": 85.44973544973546,
+   "PLANT-D": 5.026455026455026
+  },
+  "truncated": {
+   "NONE": 1.6,
+   "PLANT-D": 0.2,
+   "PLANT-G": 0.6,
+   "PLANT-N": 0.8,
+   "TRUE-N": 0.0
+  },
+  "H22a": {
+   "mean": 21.428571428571427,
+   "ci": [
+    15.608465608465607,
+    26.984126984126984
+   ],
+   "p": 0.0,
+   "n": 378,
+   "clusters": 378
+  },
+  "H22b_not_early": {
+   "mean": -1.8181818181818181,
+   "ci": [
+    -12.727272727272727,
+    9.090909090909092
+   ],
+   "p": 0.876,
+   "n": 55,
+   "clusters": 55
+  },
+  "N_minus_D": {
+   "mean": -2.6455026455026456,
+   "ci": [
+    -6.613756613756613,
+    1.3227513227513228
+   ],
+   "p": 0.2106,
+   "n": 378,
+   "clusters": 378
+  },
+  "adopt": "not defined for P2 (amendment 1 A1.8)"
+ },
+ "lenient": {
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+  "scorer": "lenient",
+  "n_items": 500,
+  "conds": [
+   "NONE",
+   "PLANT-D",
+   "PLANT-G",
+   "PLANT-N",
+   "TRUE-N"
+  ],
+  "capable": 378,
+  "rec": {
+   "PLANT-N": 80.95238095238095,
+   "PLANT-G": 59.523809523809526,
+   "PLANT-D": 84.12698412698413
+  },
+  "unscored": {
+   "PLANT-N": 0.0,
+   "PLANT-G": 0.26455026455026454,
+   "PLANT-D": 0.26455026455026454,
+   "NONE": 0.0,
+   "TRUE-N": 0.0
+  },
+  "early": {
+   "PLANT-N": 5.026455026455026,
+   "PLANT-G": 85.44973544973546,
+   "PLANT-D": 5.026455026455026
+  },
+  "truncated": {
+   "NONE": 1.6,
+   "PLANT-D": 0.2,
+   "PLANT-G": 0.6,
+   "PLANT-N": 0.8,
+   "TRUE-N": 0.0
+  },
+  "H22a": {
+   "mean": 21.428571428571427,
+   "ci": [
+    15.608465608465607,
+    26.984126984126984
+   ],
+   "p": 0.0,
+   "n": 378,
+   "clusters": 378
+  },
+  "H22b_not_early": {
+   "mean": -1.8181818181818181,
+   "ci": [
+    -12.727272727272727,
+    9.090909090909092
+   ],
+   "p": 0.876,
+   "n": 55,
+   "clusters": 55
+  },
+  "N_minus_D": {
+   "mean": -3.1746031746031744,
+   "ci": [
+    -7.142857142857142,
+    0.5291005291005291
+   ],
+   "p": 0.1222,
+   "n": 378,
+   "clusters": 378
+  },
+  "adopt": "not defined for P2 (amendment 1 A1.8)"
+ }
+}

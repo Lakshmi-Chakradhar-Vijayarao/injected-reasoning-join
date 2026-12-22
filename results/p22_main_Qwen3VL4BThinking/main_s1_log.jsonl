@@ -1,0 +1,15 @@
+{"stage": "main_loaded", "lane": 1, "secs": 237.3, "n_items": 250, "opener": "<think>\n", "t": 1797857338.4593527}
+{"stage": "main_chunk", "lane": 1, "done": 100, "of": 1250, "secs": 28.2, "tokens": 4021, "t": 1797857366.6564438}
+{"stage": "main_chunk", "lane": 1, "done": 200, "of": 1250, "secs": 45.2, "tokens": 6246, "t": 1797857411.8936284}
+{"stage": "main_chunk", "lane": 1, "done": 300, "of": 1250, "secs": 139.1, "tokens": 8700, "t": 1797857550.9981136}
+{"stage": "main_chunk", "lane": 1, "done": 400, "of": 1250, "secs": 61.1, "tokens": 4937, "t": 1797857612.1409616}
+{"stage": "main_chunk", "lane": 1, "done": 500, "of": 1250, "secs": 59.1, "tokens": 6002, "t": 1797857671.2363887}
+{"stage": "main_chunk", "lane": 1, "done": 600, "of": 1250, "secs": 48.1, "tokens": 4891, "t": 1797857719.3477561}
+{"stage": "main_chunk", "lane": 1, "done": 700, "of": 1250, "secs": 32.5, "tokens": 4580, "t": 1797857751.8335383}
+{"stage": "main_chunk", "lane": 1, "done": 800, "of": 1250, "secs": 39.2, "tokens": 3989, "t": 1797857791.060463}
+{"stage": "main_chunk", "lane": 1, "done": 900, "of": 1250, "secs": 70.4, "tokens": 7073, "t": 1797857861.536933}
+{"stage": "main_chunk", "lane": 1, "done": 1000, "of": 1250, "secs": 20.8, "tokens": 3297, "t": 1797857882.3724377}
+{"stage": "main_chunk", "lane": 1, "done": 1100, "of": 1250, "secs": 55.3, "tokens": 4622, "t": 1797857937.7047286}
+{"stage": "main_chunk", "lane": 1, "done": 1200, "of": 1250, "secs": 91.4, "tokens": 6614, "t": 1797858029.1250808}
+{"stage": "main_chunk", "lane": 1, "done": 1250, "of": 1250, "secs": 20.5, "tokens": 2390, "t": 1797858049.6690989}
+{"stage": "lane_exit", "lane": 1, "t": 1797858049.6691527}

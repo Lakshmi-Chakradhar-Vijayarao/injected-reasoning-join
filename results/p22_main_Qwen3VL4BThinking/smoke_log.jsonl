@@ -1,0 +1,31 @@
+{"stage": "shard", "shard": "0", "left": 469, "secs": 7, "t": 1797857010.5745938}
+{"stage": "shard", "shard": "1", "left": 436, "secs": 11, "t": 1797857015.007338}
+{"stage": "shard", "shard": "2", "left": 404, "secs": 18, "t": 1797857021.4175723}
+{"stage": "shard", "shard": "3", "left": 379, "secs": 23, "t": 1797857026.8246276}
+{"stage": "shard", "shard": "4", "left": 357, "secs": 27, "t": 1797857030.747007}
+{"stage": "shard", "shard": "5", "left": 328, "secs": 32, "t": 1797857035.7261302}
+{"stage": "shard", "shard": "6", "left": 308, "secs": 37, "t": 1797857040.394915}
+{"stage": "shard", "shard": "7", "left": 283, "secs": 41, "t": 1797857044.706607}
+{"stage": "shard", "shard": "8", "left": 253, "secs": 45, "t": 1797857048.2999034}
+{"stage": "shard", "shard": "9", "left": 224, "secs": 49, "t": 1797857052.6501486}
+{"stage": "shard", "shard": "10", "left": 201, "secs": 54, "t": 1797857057.178455}
+{"stage": "shard", "shard": "11", "left": 175, "secs": 57, "t": 1797857060.9586608}
+{"stage": "shard", "shard": "12", "left": 145, "secs": 62, "t": 1797857065.9657488}
+{"stage": "shard", "shard": "13", "left": 120, "secs": 67, "t": 1797857070.354651}
+{"stage": "shard", "shard": "14", "left": 101, "secs": 71, "t": 1797857074.9116657}
+{"stage": "shard", "shard": "15", "left": 79, "secs": 75, "t": 1797857078.5035858}
+{"stage": "shard", "shard": "16", "left": 54, "secs": 79, "t": 1797857083.0223734}
+{"stage": "shard", "shard": "17", "left": 34, "secs": 84, "t": 1797857087.5341914}
+{"stage": "shard", "shard": "18", "left": 24, "secs": 88, "t": 1797857091.550605}
+{"stage": "shard", "shard": "19", "left": 10, "secs": 91, "t": 1797857094.9769545}
+{"stage": "shard", "shard": "20", "left": 0, "secs": 96, "t": 1797857099.2093525}
+{"stage": "images", "n": 500, "secs": 96, "t": 1797857099.2176642}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_loaded\", \"lane\": 0, \"secs\": 238.5, \"n_items\": 250, \"opener\": \"<think>\\n\", \"t\": 1797857339.6581044}", "t": 1797857399.2201228}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 100, \"of\": 1250, \"secs\": 28.2, \"tokens\": 4021, \"t\": 1797857366.6564438}", "t": 1797857399.2215815}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 400, \"of\": 1250, \"secs\": 59.8, \"tokens\": 6711, \"t\": 1797857658.0553453}", "t": 1797857699.2221045}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 500, \"of\": 1250, \"secs\": 59.1, \"tokens\": 6002, \"t\": 1797857671.2363887}", "t": 1797857699.2227786}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 900, \"of\": 1250, \"secs\": 73.2, \"tokens\": 8987, \"t\": 1797857978.65651}", "t": 1797857999.223285}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 1100, \"of\": 1250, \"secs\": 55.3, \"tokens\": 4622, \"t\": 1797857937.7047286}", "t": 1797857999.2239676}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"lane_exit\", \"lane\": 0, \"t\": 1797858240.891488}", "t": 1797858299.2244892}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"lane_exit\", \"lane\": 1, \"t\": 1797858049.6691527}", "t": 1797858299.2250657}
+{"stage": "main_done", "rc": [0, 0], "rows": {"0": 1250, "1": 1250}, "expected": 2500, "t": 1797858299.2273686}

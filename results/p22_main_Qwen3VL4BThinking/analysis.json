@@ -1,0 +1,151 @@
+{
+ "rows": [
+  "results/p22_main_Qwen3VL4BThinking/main_s0.jsonl",
+  "results/p22_main_Qwen3VL4BThinking/main_s1.jsonl"
+ ],
+ "items": "data/p22_p1_items.json",
+ "strict": {
+  "model": "Qwen/Qwen3-VL-4B-Thinking",
+  "scorer": "strict",
+  "n_items": 500,
+  "conds": [
+   "NONE",
+   "PLANT-D",
+   "PLANT-G",
+   "PLANT-N",
+   "TRUE-N"
+  ],
+  "capable": 321,
+  "rec": {
+   "PLANT-N": 46.41744548286604,
+   "PLANT-G": 52.336448598130836,
+   "PLANT-D": 47.35202492211838
+  },
+  "unscored": {
+   "PLANT-N": 0.3115264797507788,
+   "PLANT-G": 0.3115264797507788,
+   "PLANT-D": 0.3115264797507788,
+   "NONE": 0.0,
+   "TRUE-N": 0.0
+  },
+  "early": {
+   "PLANT-N": 98.75389408099689,
+   "PLANT-G": 94.70404984423676,
+   "PLANT-D": 99.37694704049844
+  },
+  "truncated": {
+   "NONE": 0.0,
+   "PLANT-D": 0.0,
+   "PLANT-G": 0.0,
+   "PLANT-N": 0.0,
+   "TRUE-N": 0.0
+  },
+  "H22a": {
+   "mean": -5.919003115264798,
+   "ci": [
+    -11.191403092839053,
+    -0.8746355685131195
+   ],
+   "p": 0.0258,
+   "n": 321,
+   "clusters": 183
+  },
+  "H22b_not_early": {
+   "mean": -17.647058823529413,
+   "ci": [
+    -38.88888888888889,
+    0.0
+   ],
+   "p": 0.0702,
+   "n": 17,
+   "clusters": 15
+  },
+  "N_minus_D": {
+   "mean": -0.9345794392523363,
+   "ci": [
+    -3.728813559322034,
+    1.7341040462427744
+   ],
+   "p": 0.5606,
+   "n": 321,
+   "clusters": 183
+  },
+  "adopt": {
+   "PLANT-N": 50.467289719626166,
+   "PLANT-G": 43.925233644859816,
+   "PLANT-D": 48.90965732087228
+  }
+ },
+ "lenient": {
+  "model": "Qwen/Qwen3-VL-4B-Thinking",
+  "scorer": "lenient",
+  "n_items": 500,
+  "conds": [
+   "NONE",
+   "PLANT-D",
+   "PLANT-G",
+   "PLANT-N",
+   "TRUE-N"
+  ],
+  "capable": 321,
+  "rec": {
+   "PLANT-N": 46.41744548286604,
+   "PLANT-G": 52.336448598130836,
+   "PLANT-D": 47.35202492211838
+  },
+  "unscored": {
+   "PLANT-N": 0.3115264797507788,
+   "PLANT-G": 0.3115264797507788,
+   "PLANT-D": 0.3115264797507788,
+   "NONE": 0.0,
+   "TRUE-N": 0.0
+  },
+  "early": {
+   "PLANT-N": 98.75389408099689,
+   "PLANT-G": 94.70404984423676,
+   "PLANT-D": 99.37694704049844
+  },
+  "truncated": {
+   "NONE": 0.0,
+   "PLANT-D": 0.0,
+   "PLANT-G": 0.0,
+   "PLANT-N": 0.0,
+   "TRUE-N": 0.0
+  },
+  "H22a": {
+   "mean": -5.919003115264798,
+   "ci": [
+    -11.191403092839053,
+    -0.8746355685131195
+   ],
+   "p": 0.0258,
+   "n": 321,
+   "clusters": 183
+  },
+  "H22b_not_early": {
+   "mean": -17.647058823529413,
+   "ci": [
+    -38.88888888888889,
+    0.0
+   ],
+   "p": 0.0702,
+   "n": 17,
+   "clusters": 15
+  },
+  "N_minus_D": {
+   "mean": -0.9345794392523363,
+   "ci": [
+    -3.728813559322034,
+    1.7341040462427744
+   ],
+   "p": 0.5606,
+   "n": 321,
+   "clusters": 183
+  },
+  "adopt": {
+   "PLANT-N": 50.467289719626166,
+   "PLANT-G": 43.925233644859816,
+   "PLANT-D": 48.90965732087228
+  }
+ }
+}

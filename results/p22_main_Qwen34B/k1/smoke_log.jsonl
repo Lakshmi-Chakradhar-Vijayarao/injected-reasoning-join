@@ -1,0 +1,51 @@
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_loaded\", \"lane\": 0, \"secs\": 180.2, \"n_items\": 125, \"opener\": \"<think>\\n\", \"t\": 1797857214.0380595}", "t": 1797857333.6635833}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_loaded\", \"lane\": 1, \"secs\": 180.1, \"n_items\": 125, \"opener\": \"<think>\\n\", \"t\": 1797857213.8643644}", "t": 1797857333.664286}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_loaded\", \"lane\": 0, \"secs\": 180.2, \"n_items\": 125, \"opener\": \"<think>\\n\", \"t\": 1797857214.0380595}", "t": 1797857633.6648505}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_loaded\", \"lane\": 1, \"secs\": 180.1, \"n_items\": 125, \"opener\": \"<think>\\n\", \"t\": 1797857213.8643644}", "t": 1797857633.6652317}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_loaded\", \"lane\": 0, \"secs\": 180.2, \"n_items\": 125, \"opener\": \"<think>\\n\", \"t\": 1797857214.0380595}", "t": 1797857933.6656668}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_loaded\", \"lane\": 1, \"secs\": 180.1, \"n_items\": 125, \"opener\": \"<think>\\n\", \"t\": 1797857213.8643644}", "t": 1797857933.6662712}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_loaded\", \"lane\": 0, \"secs\": 180.2, \"n_items\": 125, \"opener\": \"<think>\\n\", \"t\": 1797857214.0380595}", "t": 1797858233.6666737}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_loaded\", \"lane\": 1, \"secs\": 180.1, \"n_items\": 125, \"opener\": \"<think>\\n\", \"t\": 1797857213.8643644}", "t": 1797858233.668362}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 100, \"of\": 625, \"secs\": 1168.7, \"tokens\": 141829, \"t\": 1797858383.4465563}", "t": 1797858533.6687927}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_loaded\", \"lane\": 1, \"secs\": 180.1, \"n_items\": 125, \"opener\": \"<think>\\n\", \"t\": 1797857213.8643644}", "t": 1797858533.669101}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 100, \"of\": 625, \"secs\": 1168.7, \"tokens\": 141829, \"t\": 1797858383.4465563}", "t": 1797858833.669561}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 100, \"of\": 625, \"secs\": 1344.0, \"tokens\": 138461, \"t\": 1797858558.2967885}", "t": 1797858833.6703284}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 100, \"of\": 625, \"secs\": 1168.7, \"tokens\": 141829, \"t\": 1797858383.4465563}", "t": 1797859133.6708126}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 100, \"of\": 625, \"secs\": 1344.0, \"tokens\": 138461, \"t\": 1797858558.2967885}", "t": 1797859133.6714878}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 100, \"of\": 625, \"secs\": 1168.7, \"tokens\": 141829, \"t\": 1797858383.4465563}", "t": 1797859433.671975}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 200, \"of\": 625, \"secs\": 579.4, \"tokens\": 103215, \"t\": 1797859138.1008883}", "t": 1797859433.6726472}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 200, \"of\": 625, \"secs\": 1238.7, \"tokens\": 142110, \"t\": 1797859622.7346718}", "t": 1797859733.673128}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 200, \"of\": 625, \"secs\": 579.4, \"tokens\": 103215, \"t\": 1797859138.1008883}", "t": 1797859733.6737485}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 200, \"of\": 625, \"secs\": 1238.7, \"tokens\": 142110, \"t\": 1797859622.7346718}", "t": 1797860033.6742208}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 300, \"of\": 625, \"secs\": 754.4, \"tokens\": 117543, \"t\": 1797859892.9476006}", "t": 1797860033.6748729}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 200, \"of\": 625, \"secs\": 1238.7, \"tokens\": 142110, \"t\": 1797859622.7346718}", "t": 1797860333.6753309}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 300, \"of\": 625, \"secs\": 754.4, \"tokens\": 117543, \"t\": 1797859892.9476006}", "t": 1797860333.675957}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 200, \"of\": 625, \"secs\": 1238.7, \"tokens\": 142110, \"t\": 1797859622.7346718}", "t": 1797860633.6764665}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 300, \"of\": 625, \"secs\": 754.4, \"tokens\": 117543, \"t\": 1797859892.9476006}", "t": 1797860633.6771739}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 300, \"of\": 625, \"secs\": 1230.2, \"tokens\": 141434, \"t\": 1797860853.4651954}", "t": 1797860933.677712}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 300, \"of\": 625, \"secs\": 754.4, \"tokens\": 117543, \"t\": 1797859892.9476006}", "t": 1797860933.678435}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 300, \"of\": 625, \"secs\": 1230.2, \"tokens\": 141434, \"t\": 1797860853.4651954}", "t": 1797861233.6788626}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 300, \"of\": 625, \"secs\": 754.4, \"tokens\": 117543, \"t\": 1797859892.9476006}", "t": 1797861233.6794863}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 300, \"of\": 625, \"secs\": 1230.2, \"tokens\": 141434, \"t\": 1797860853.4651954}", "t": 1797861533.6799157}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 400, \"of\": 625, \"secs\": 1636.2, \"tokens\": 144215, \"t\": 1797861529.6990185}", "t": 1797861533.680489}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 400, \"of\": 625, \"secs\": 869.7, \"tokens\": 119483, \"t\": 1797861723.6203554}", "t": 1797861833.6808996}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 400, \"of\": 625, \"secs\": 1636.2, \"tokens\": 144215, \"t\": 1797861529.6990185}", "t": 1797861833.6814916}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 400, \"of\": 625, \"secs\": 869.7, \"tokens\": 119483, \"t\": 1797861723.6203554}", "t": 1797862133.6820784}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 400, \"of\": 625, \"secs\": 1636.2, \"tokens\": 144215, \"t\": 1797861529.6990185}", "t": 1797862133.6826963}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 400, \"of\": 625, \"secs\": 869.7, \"tokens\": 119483, \"t\": 1797861723.6203554}", "t": 1797862433.6831741}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 400, \"of\": 625, \"secs\": 1636.2, \"tokens\": 144215, \"t\": 1797861529.6990185}", "t": 1797862433.6838791}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 500, \"of\": 625, \"secs\": 797.8, \"tokens\": 115940, \"t\": 1797862522.0025036}", "t": 1797862733.6843417}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 400, \"of\": 625, \"secs\": 1636.2, \"tokens\": 144215, \"t\": 1797861529.6990185}", "t": 1797862733.6848745}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 500, \"of\": 625, \"secs\": 797.8, \"tokens\": 115940, \"t\": 1797862522.0025036}", "t": 1797863033.6853418}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 500, \"of\": 625, \"secs\": 1324.8, \"tokens\": 139852, \"t\": 1797862855.1001258}", "t": 1797863033.6860707}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 500, \"of\": 625, \"secs\": 797.8, \"tokens\": 115940, \"t\": 1797862522.0025036}", "t": 1797863333.686556}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 500, \"of\": 625, \"secs\": 1324.8, \"tokens\": 139852, \"t\": 1797862855.1001258}", "t": 1797863333.6872818}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 500, \"of\": 625, \"secs\": 797.8, \"tokens\": 115940, \"t\": 1797862522.0025036}", "t": 1797863633.687766}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 500, \"of\": 625, \"secs\": 1324.8, \"tokens\": 139852, \"t\": 1797862855.1001258}", "t": 1797863633.6883569}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"main_chunk\", \"lane\": 0, \"done\": 600, \"of\": 625, \"secs\": 1251.4, \"tokens\": 133042, \"t\": 1797863773.9154353}", "t": 1797863933.6889033}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 600, \"of\": 625, \"secs\": 995.7, \"tokens\": 116343, \"t\": 1797863851.2125213}", "t": 1797863933.6895874}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"lane_exit\", \"lane\": 0, \"t\": 1797864066.0754852}", "t": 1797864233.690113}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"main_chunk\", \"lane\": 1, \"done\": 600, \"of\": 625, \"secs\": 995.7, \"tokens\": 116343, \"t\": 1797863851.2125213}", "t": 1797864233.690349}
+{"stage": "lane_progress", "lane": 0, "last": "{\"stage\": \"lane_exit\", \"lane\": 0, \"t\": 1797864066.0754852}", "t": 1797864533.6911047}
+{"stage": "lane_progress", "lane": 1, "last": "{\"stage\": \"lane_exit\", \"lane\": 1, \"t\": 1797864522.400093}", "t": 1797864533.69134}
+{"stage": "main_done", "rc": [0, 0], "rows": {"0": 625, "1": 625}, "expected": 1250, "t": 1797864533.6973596}

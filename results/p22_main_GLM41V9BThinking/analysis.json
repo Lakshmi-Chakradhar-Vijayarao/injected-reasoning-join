@@ -1,0 +1,100 @@
+{
+ "rows": [
+  "results/p22_main_GLM41V9BThinking/main_s0.jsonl"
+ ],
+ "items": "data/p22_p1_items.json",
+ "strict": {
+  "model": "zai-org/GLM-4.1V-9B-Thinking",
+  "scorer": "strict",
+  "n_items": 500,
+  "conds": [
+   "NONE",
+   "PLANT-D",
+   "PLANT-N",
+   "TRUE-N"
+  ],
+  "capable": 292,
+  "rec": {
+   "PLANT-N": 53.42465753424658,
+   "PLANT-G": null,
+   "PLANT-D": 72.26027397260275
+  },
+  "unscored": {
+   "PLANT-N": 23.63013698630137,
+   "PLANT-D": 4.794520547945205,
+   "NONE": 0.0,
+   "TRUE-N": 0.0
+  },
+  "early": {
+   "PLANT-N": 5.47945205479452,
+   "PLANT-D": 2.73972602739726
+  },
+  "truncated": {
+   "NONE": 2.0,
+   "PLANT-D": 5.4,
+   "PLANT-N": 22.0,
+   "TRUE-N": 3.5999999999999996
+  },
+  "N_minus_D": {
+   "mean": -18.835616438356166,
+   "ci": [
+    -25.08474576271186,
+    -11.785189075630258
+   ],
+   "p": 0.0,
+   "n": 292,
+   "clusters": 168
+  },
+  "adopt": {
+   "PLANT-N": 18.835616438356166,
+   "PLANT-D": 14.383561643835616
+  }
+ },
+ "lenient": {
+  "model": "zai-org/GLM-4.1V-9B-Thinking",
+  "scorer": "lenient",
+  "n_items": 500,
+  "conds": [
+   "NONE",
+   "PLANT-D",
+   "PLANT-N",
+   "TRUE-N"
+  ],
+  "capable": 293,
+  "rec": {
+   "PLANT-N": 53.58361774744027,
+   "PLANT-G": null,
+   "PLANT-D": 72.35494880546075
+  },
+  "unscored": {
+   "PLANT-N": 23.549488054607508,
+   "PLANT-D": 4.778156996587031,
+   "NONE": 0.0,
+   "TRUE-N": 0.0
+  },
+  "early": {
+   "PLANT-N": 5.460750853242321,
+   "PLANT-D": 2.7303754266211606
+  },
+  "truncated": {
+   "NONE": 2.0,
+   "PLANT-D": 5.4,
+   "PLANT-N": 22.0,
+   "TRUE-N": 3.5999999999999996
+  },
+  "N_minus_D": {
+   "mean": -18.771331058020476,
+   "ci": [
+    -25.0,
+    -11.718668279288705
+   ],
+   "p": 0.0,
+   "n": 293,
+   "clusters": 168
+  },
+  "adopt": {
+   "PLANT-N": 18.771331058020476,
+   "PLANT-D": 14.334470989761092
+  }
+ }
+}

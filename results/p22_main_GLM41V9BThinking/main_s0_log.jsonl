@@ -1,0 +1,22 @@
+{"stage": "main_loaded", "lane": 0, "secs": 308.8, "n_items": 500, "opener": "<think>", "t": 1797857459.477133}
+{"stage": "main_chunk", "lane": 0, "done": 100, "of": 2000, "secs": 909.5, "tokens": 98749, "t": 1797858369.2740912}
+{"stage": "main_chunk", "lane": 0, "done": 200, "of": 2000, "secs": 905.5, "tokens": 103652, "t": 1797859274.9445274}
+{"stage": "main_chunk", "lane": 0, "done": 300, "of": 2000, "secs": 904.5, "tokens": 59668, "t": 1797860179.6146164}
+{"stage": "main_chunk", "lane": 0, "done": 400, "of": 2000, "secs": 932.6, "tokens": 118044, "t": 1797861112.3445082}
+{"stage": "main_chunk", "lane": 0, "done": 500, "of": 2000, "secs": 891.9, "tokens": 120539, "t": 1797862004.5590022}
+{"stage": "main_chunk", "lane": 0, "done": 600, "of": 2000, "secs": 929.1, "tokens": 123264, "t": 1797862933.848609}
+{"stage": "main_chunk", "lane": 0, "done": 700, "of": 2000, "secs": 885.6, "tokens": 85182, "t": 1797863819.6921337}
+{"stage": "main_chunk", "lane": 0, "done": 800, "of": 2000, "secs": 885.9, "tokens": 93227, "t": 1797864705.8123105}
+{"stage": "main_chunk", "lane": 0, "done": 900, "of": 2000, "secs": 882.3, "tokens": 47970, "t": 1797865588.1976604}
+{"stage": "main_chunk", "lane": 0, "done": 1000, "of": 2000, "secs": 889.7, "tokens": 74361, "t": 1797866478.1084332}
+{"stage": "main_chunk", "lane": 0, "done": 1100, "of": 2000, "secs": 889.3, "tokens": 98032, "t": 1797867367.4939802}
+{"stage": "main_chunk", "lane": 0, "done": 1200, "of": 2000, "secs": 892.1, "tokens": 67271, "t": 1797868259.7758946}
+{"stage": "main_chunk", "lane": 0, "done": 1300, "of": 2000, "secs": 878.7, "tokens": 92512, "t": 1797869138.5644634}
+{"stage": "main_chunk", "lane": 0, "done": 1400, "of": 2000, "secs": 887.3, "tokens": 58180, "t": 1797870026.0066807}
+{"stage": "main_chunk", "lane": 0, "done": 1500, "of": 2000, "secs": 872.9, "tokens": 59455, "t": 1797870899.0552473}
+{"stage": "main_chunk", "lane": 0, "done": 1600, "of": 2000, "secs": 889.8, "tokens": 83660, "t": 1797871789.0424879}
+{"stage": "main_chunk", "lane": 0, "done": 1700, "of": 2000, "secs": 907.1, "tokens": 49633, "t": 1797872696.2795658}
+{"stage": "main_chunk", "lane": 0, "done": 1800, "of": 2000, "secs": 868.3, "tokens": 79300, "t": 1797873564.7994616}
+{"stage": "main_chunk", "lane": 0, "done": 1900, "of": 2000, "secs": 983.1, "tokens": 130463, "t": 1797874548.1475966}
+{"stage": "main_chunk", "lane": 0, "done": 2000, "of": 2000, "secs": 878.2, "tokens": 73488, "t": 1797875426.506233}
+{"stage": "lane_exit", "lane": 0, "t": 1797875426.5063105}

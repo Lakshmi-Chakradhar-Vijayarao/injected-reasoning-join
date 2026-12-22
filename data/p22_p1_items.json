@@ -1,0 +1,7012 @@
+{
+"items": [
+{
+"id": "19819068",
+"image_id": "2344588",
+"question": "What color is the shirt?",
+"answer_value": "red",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2344588.jpg"
+},
+{
+"id": "14799121",
+"image_id": "2409089",
+"question": "What color is the dip in the middle?",
+"answer_value": "gray",
+"cluster": "middle",
+"fact": {
+"kind": "colour",
+"target": "dip in the middle",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2409089.jpg"
+},
+{
+"id": "11924770",
+"image_id": "2392060",
+"question": "What color is the jacket?",
+"answer_value": "yellow",
+"cluster": "jacket",
+"fact": {
+"kind": "colour",
+"target": "jacket",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2392060.jpg"
+},
+{
+"id": "05815175",
+"image_id": "2415919",
+"question": "What is the color of the thin tape?",
+"answer_value": "yellow",
+"cluster": "tape",
+"fact": {
+"kind": "colour",
+"target": "thin tape",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2415919.jpg"
+},
+{
+"id": "04953398",
+"image_id": "2367397",
+"question": "What color is the floor?",
+"answer_value": "red",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "floor",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2367397.jpg"
+},
+{
+"id": "151036475",
+"image_id": "2348520",
+"question": "What color is the jacket?",
+"answer_value": "black",
+"cluster": "jacket",
+"fact": {
+"kind": "colour",
+"target": "jacket",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2348520.jpg"
+},
+{
+"id": "15711873",
+"image_id": "2376061",
+"question": "What color is the vehicle on the left side of the photo?",
+"answer_value": "white",
+"cluster": "photo",
+"fact": {
+"kind": "colour",
+"target": "vehicle on the left side of the photo",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2376061.jpg"
+},
+{
+"id": "04738929",
+"image_id": "2401087",
+"question": "What is the color of the sky?",
+"answer_value": "white",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "sky",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2401087.jpg"
+},
+{
+"id": "01405296",
+"image_id": "2412996",
+"question": "What color is the floor?",
+"answer_value": "white",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "floor",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2412996.jpg"
+},
+{
+"id": "07579156",
+"image_id": "2320075",
+"question": "What is the color of the shirt?",
+"answer_value": "orange",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "orange"
+},
+"kind": "vl",
+"image": "gqa_img/2320075.jpg"
+},
+{
+"id": "15255564",
+"image_id": "2382477",
+"question": "What is the color of the license plate?",
+"answer_value": "white",
+"cluster": "plate",
+"fact": {
+"kind": "colour",
+"target": "license plate",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2382477.jpg"
+},
+{
+"id": "0736931",
+"image_id": "2349656",
+"question": "What color is the shirt?",
+"answer_value": "blue",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2349656.jpg"
+},
+{
+"id": "00806577",
+"image_id": "2381236",
+"question": "Which color is the hair?",
+"answer_value": "black",
+"cluster": "hair",
+"fact": {
+"kind": "colour",
+"target": "hair",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2381236.jpg"
+},
+{
+"id": "16133877",
+"image_id": "1961",
+"question": "What is the color of the wood door?",
+"answer_value": "green",
+"cluster": "door",
+"fact": {
+"kind": "colour",
+"target": "wood door",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/1961.jpg"
+},
+{
+"id": "09380317",
+"image_id": "2412781",
+"question": "What is the color of the tall mountains?",
+"answer_value": "green",
+"cluster": "mountains",
+"fact": {
+"kind": "colour",
+"target": "tall mountains",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2412781.jpg"
+},
+{
+"id": "03794272",
+"image_id": "2356074",
+"question": "What is the color of the shirt?",
+"answer_value": "black",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2356074.jpg"
+},
+{
+"id": "00540032",
+"image_id": "713778",
+"question": "What color is the bicycle?",
+"answer_value": "gray",
+"cluster": "bicycle",
+"fact": {
+"kind": "colour",
+"target": "bicycle",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/713778.jpg"
+},
+{
+"id": "17493100",
+"image_id": "2378604",
+"question": "Which color is the hair band?",
+"answer_value": "white",
+"cluster": "band",
+"fact": {
+"kind": "colour",
+"target": "hair band",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2378604.jpg"
+},
+{
+"id": "08567826",
+"image_id": "2324508",
+"question": "What is the color of the shelf?",
+"answer_value": "brown",
+"cluster": "shelf",
+"fact": {
+"kind": "colour",
+"target": "shelf",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2324508.jpg"
+},
+{
+"id": "15629942",
+"image_id": "2389427",
+"question": "What color is the grassy field?",
+"answer_value": "green",
+"cluster": "field",
+"fact": {
+"kind": "colour",
+"target": "grassy field",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2389427.jpg"
+},
+{
+"id": "10839833",
+"image_id": "2396851",
+"question": "What color is the shirt?",
+"answer_value": "yellow",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2396851.jpg"
+},
+{
+"id": "03927910",
+"image_id": "2318743",
+"question": "What is the color of the blinds?",
+"answer_value": "blue",
+"cluster": "blinds",
+"fact": {
+"kind": "colour",
+"target": "blinds",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2318743.jpg"
+},
+{
+"id": "1258720",
+"image_id": "2354046",
+"question": "What is the color of the small car?",
+"answer_value": "gray",
+"cluster": "car",
+"fact": {
+"kind": "colour",
+"target": "small car",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2354046.jpg"
+},
+{
+"id": "17884470",
+"image_id": "2327424",
+"question": "The bag has what color?",
+"answer_value": "purple",
+"cluster": "bag",
+"fact": {
+"kind": "colour",
+"target": "bag",
+"value": "purple"
+},
+"kind": "vl",
+"image": "gqa_img/2327424.jpg"
+},
+{
+"id": "11398141",
+"image_id": "2375999",
+"question": "The baseball field has what color?",
+"answer_value": "brown",
+"cluster": "field",
+"fact": {
+"kind": "colour",
+"target": "baseball field",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2375999.jpg"
+},
+{
+"id": "10852299",
+"image_id": "2323784",
+"question": "Which color is the cat?",
+"answer_value": "black",
+"cluster": "cat",
+"fact": {
+"kind": "colour",
+"target": "cat",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2323784.jpg"
+},
+{
+"id": "06120492",
+"image_id": "2388283",
+"question": "Which color is the manhole cover?",
+"answer_value": "brown",
+"cluster": "cover",
+"fact": {
+"kind": "colour",
+"target": "manhole cover",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2388283.jpg"
+},
+{
+"id": "04672685",
+"image_id": "1592021",
+"question": "Which color is the dress?",
+"answer_value": "blue",
+"cluster": "dress",
+"fact": {
+"kind": "colour",
+"target": "dress",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/1592021.jpg"
+},
+{
+"id": "1592869",
+"image_id": "2399038",
+"question": "What is the color of the bowl?",
+"answer_value": "white",
+"cluster": "bowl",
+"fact": {
+"kind": "colour",
+"target": "bowl",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2399038.jpg"
+},
+{
+"id": "17982844",
+"image_id": "2357109",
+"question": "Which color is the storage box?",
+"answer_value": "black",
+"cluster": "box",
+"fact": {
+"kind": "colour",
+"target": "storage box",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2357109.jpg"
+},
+{
+"id": "01882226",
+"image_id": "2345978",
+"question": "What is the color of the ring that is not long?",
+"answer_value": "white",
+"cluster": "long",
+"fact": {
+"kind": "colour",
+"target": "ring that is not long",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2345978.jpg"
+},
+{
+"id": "10292350",
+"image_id": "2358659",
+"question": "What color is the shirt?",
+"answer_value": "black",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2358659.jpg"
+},
+{
+"id": "11166621",
+"image_id": "2374922",
+"question": "Which color is the dish?",
+"answer_value": "brown",
+"cluster": "dish",
+"fact": {
+"kind": "colour",
+"target": "dish",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2374922.jpg"
+},
+{
+"id": "03540164",
+"image_id": "2342954",
+"question": "What is the color of the bag that is in the bottom part of the image?",
+"answer_value": "pink",
+"cluster": "image",
+"fact": {
+"kind": "colour",
+"target": "bag that is in the bottom part of the image",
+"value": "pink"
+},
+"kind": "vl",
+"image": "gqa_img/2342954.jpg"
+},
+{
+"id": "121021005",
+"image_id": "2408618",
+"question": "What color is the grass?",
+"answer_value": "green",
+"cluster": "grass",
+"fact": {
+"kind": "colour",
+"target": "grass",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2408618.jpg"
+},
+{
+"id": "01386745",
+"image_id": "2364529",
+"question": "Which color is the train?",
+"answer_value": "yellow",
+"cluster": "train",
+"fact": {
+"kind": "colour",
+"target": "train",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2364529.jpg"
+},
+{
+"id": "10203861",
+"image_id": "2401244",
+"question": "What is the color of the street?",
+"answer_value": "gray",
+"cluster": "street",
+"fact": {
+"kind": "colour",
+"target": "street",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2401244.jpg"
+},
+{
+"id": "14106769",
+"image_id": "2328317",
+"question": "What is the color of the jacket?",
+"answer_value": "blue",
+"cluster": "jacket",
+"fact": {
+"kind": "colour",
+"target": "jacket",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2328317.jpg"
+},
+{
+"id": "12304338",
+"image_id": "4117",
+"question": "What color is the suit?",
+"answer_value": "black",
+"cluster": "suit",
+"fact": {
+"kind": "colour",
+"target": "suit",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/4117.jpg"
+},
+{
+"id": "11167557",
+"image_id": "2318492",
+"question": "What color is the coat?",
+"answer_value": "black",
+"cluster": "coat",
+"fact": {
+"kind": "colour",
+"target": "coat",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2318492.jpg"
+},
+{
+"id": "03649280",
+"image_id": "2374204",
+"question": "What color is the bus?",
+"answer_value": "blue",
+"cluster": "bus",
+"fact": {
+"kind": "colour",
+"target": "bus",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2374204.jpg"
+},
+{
+"id": "11244352",
+"image_id": "2417583",
+"question": "What color is the sweater?",
+"answer_value": "brown",
+"cluster": "sweater",
+"fact": {
+"kind": "colour",
+"target": "sweater",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2417583.jpg"
+},
+{
+"id": "18514004",
+"image_id": "2378383",
+"question": "What color is the rope?",
+"answer_value": "yellow",
+"cluster": "rope",
+"fact": {
+"kind": "colour",
+"target": "rope",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2378383.jpg"
+},
+{
+"id": "19640500",
+"image_id": "2363235",
+"question": "Which color is the guitar on the left?",
+"answer_value": "red",
+"cluster": "left",
+"fact": {
+"kind": "colour",
+"target": "guitar on the left",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2363235.jpg"
+},
+{
+"id": "14584128",
+"image_id": "2384415",
+"question": "What color is the toilet seat?",
+"answer_value": "brown",
+"cluster": "seat",
+"fact": {
+"kind": "colour",
+"target": "toilet seat",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2384415.jpg"
+},
+{
+"id": "07554613",
+"image_id": "2325764",
+"question": "Which color is the shirt?",
+"answer_value": "white",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2325764.jpg"
+},
+{
+"id": "06133156",
+"image_id": "2374303",
+"question": "What is the color of the chair?",
+"answer_value": "gray",
+"cluster": "chair",
+"fact": {
+"kind": "colour",
+"target": "chair",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2374303.jpg"
+},
+{
+"id": "05316806",
+"image_id": "2331204",
+"question": "What color is the curtain on the left side?",
+"answer_value": "tan",
+"cluster": "side",
+"fact": {
+"kind": "colour",
+"target": "curtain on the left side",
+"value": "tan"
+},
+"kind": "vl",
+"image": "gqa_img/2331204.jpg"
+},
+{
+"id": "0819375",
+"image_id": "2320584",
+"question": "What color is the cat that is lying?",
+"answer_value": "gray",
+"cluster": "lying",
+"fact": {
+"kind": "colour",
+"target": "cat that is lying",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2320584.jpg"
+},
+{
+"id": "16494849",
+"image_id": "2380369",
+"question": "Which color is the shirt?",
+"answer_value": "green",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2380369.jpg"
+},
+{
+"id": "19697982",
+"image_id": "2354633",
+"question": "What is the color of the hair that looks short?",
+"answer_value": "brown",
+"cluster": "short",
+"fact": {
+"kind": "colour",
+"target": "hair that looks short",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2354633.jpg"
+},
+{
+"id": "11674789",
+"image_id": "2374026",
+"question": "The table has what color?",
+"answer_value": "gray",
+"cluster": "table",
+"fact": {
+"kind": "colour",
+"target": "table",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2374026.jpg"
+},
+{
+"id": "17133963",
+"image_id": "2382628",
+"question": "What color is the round orange?",
+"answer_value": "yellow",
+"cluster": "orange",
+"fact": {
+"kind": "colour",
+"target": "round orange",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2382628.jpg"
+},
+{
+"id": "00661721",
+"image_id": "2328091",
+"question": "What color is the table?",
+"answer_value": "blue",
+"cluster": "table",
+"fact": {
+"kind": "colour",
+"target": "table",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2328091.jpg"
+},
+{
+"id": "19178712",
+"image_id": "2376753",
+"question": "What is the color of the cap?",
+"answer_value": "brown",
+"cluster": "cap",
+"fact": {
+"kind": "colour",
+"target": "cap",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2376753.jpg"
+},
+{
+"id": "08591576",
+"image_id": "2410305",
+"question": "What is the color of the pillow?",
+"answer_value": "white",
+"cluster": "pillow",
+"fact": {
+"kind": "colour",
+"target": "pillow",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2410305.jpg"
+},
+{
+"id": "18228928",
+"image_id": "2376570",
+"question": "What is the color of the bandana?",
+"answer_value": "blue",
+"cluster": "bandana",
+"fact": {
+"kind": "colour",
+"target": "bandana",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2376570.jpg"
+},
+{
+"id": "12938013",
+"image_id": "2414376",
+"question": "What color is the light floor?",
+"answer_value": "beige",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "light floor",
+"value": "beige"
+},
+"kind": "vl",
+"image": "gqa_img/2414376.jpg"
+},
+{
+"id": "09502542",
+"image_id": "2408427",
+"question": "What is the color of the clear sky?",
+"answer_value": "white",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "clear sky",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2408427.jpg"
+},
+{
+"id": "038226",
+"image_id": "2349931",
+"question": "Which color is the water?",
+"answer_value": "green",
+"cluster": "water",
+"fact": {
+"kind": "colour",
+"target": "water",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2349931.jpg"
+},
+{
+"id": "11900875",
+"image_id": "2354658",
+"question": "What is the color of the pants?",
+"answer_value": "white",
+"cluster": "pants",
+"fact": {
+"kind": "colour",
+"target": "pants",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2354658.jpg"
+},
+{
+"id": "11557345",
+"image_id": "2356468",
+"question": "What is the color of the cap?",
+"answer_value": "gray",
+"cluster": "cap",
+"fact": {
+"kind": "colour",
+"target": "cap",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2356468.jpg"
+},
+{
+"id": "02413623",
+"image_id": "2392590",
+"question": "What is the color of the water?",
+"answer_value": "blue",
+"cluster": "water",
+"fact": {
+"kind": "colour",
+"target": "water",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2392590.jpg"
+},
+{
+"id": "10316518",
+"image_id": "2341652",
+"question": "What color is the sky?",
+"answer_value": "gray",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "sky",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2341652.jpg"
+},
+{
+"id": "19319531",
+"image_id": "2405346",
+"question": "What color is the rug?",
+"answer_value": "brown",
+"cluster": "rug",
+"fact": {
+"kind": "colour",
+"target": "rug",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2405346.jpg"
+},
+{
+"id": "15807926",
+"image_id": "2405171",
+"question": "What color is the helmet?",
+"answer_value": "red",
+"cluster": "helmet",
+"fact": {
+"kind": "colour",
+"target": "helmet",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2405171.jpg"
+},
+{
+"id": "10280912",
+"image_id": "2318046",
+"question": "What color is the dog?",
+"answer_value": "black",
+"cluster": "dog",
+"fact": {
+"kind": "colour",
+"target": "dog",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2318046.jpg"
+},
+{
+"id": "16892520",
+"image_id": "2327101",
+"question": "The jeep has what color?",
+"answer_value": "black",
+"cluster": "jeep",
+"fact": {
+"kind": "colour",
+"target": "jeep",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2327101.jpg"
+},
+{
+"id": "181017815",
+"image_id": "2384750",
+"question": "What color is the large glass?",
+"answer_value": "blue",
+"cluster": "glass",
+"fact": {
+"kind": "colour",
+"target": "large glass",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2384750.jpg"
+},
+{
+"id": "15578317",
+"image_id": "2361465",
+"question": "What is the color of the trousers?",
+"answer_value": "black",
+"cluster": "trousers",
+"fact": {
+"kind": "colour",
+"target": "trousers",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2361465.jpg"
+},
+{
+"id": "1146314",
+"image_id": "2361962",
+"question": "What color is the microwave on the left?",
+"answer_value": "black",
+"cluster": "left",
+"fact": {
+"kind": "colour",
+"target": "microwave on the left",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2361962.jpg"
+},
+{
+"id": "17891898",
+"image_id": "2346668",
+"question": "What color is the sweater?",
+"answer_value": "white",
+"cluster": "sweater",
+"fact": {
+"kind": "colour",
+"target": "sweater",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2346668.jpg"
+},
+{
+"id": "09416252",
+"image_id": "321",
+"question": "What color is the porch?",
+"answer_value": "white",
+"cluster": "porch",
+"fact": {
+"kind": "colour",
+"target": "porch",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/321.jpg"
+},
+{
+"id": "04775494",
+"image_id": "2351523",
+"question": "What color is the water?",
+"answer_value": "white",
+"cluster": "water",
+"fact": {
+"kind": "colour",
+"target": "water",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2351523.jpg"
+},
+{
+"id": "15842201",
+"image_id": "2413984",
+"question": "Which color is the necktie?",
+"answer_value": "blue",
+"cluster": "necktie",
+"fact": {
+"kind": "colour",
+"target": "necktie",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2413984.jpg"
+},
+{
+"id": "12762612",
+"image_id": "2415173",
+"question": "What color is the water?",
+"answer_value": "green",
+"cluster": "water",
+"fact": {
+"kind": "colour",
+"target": "water",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2415173.jpg"
+},
+{
+"id": "04924152",
+"image_id": "2408348",
+"question": "Which color is the picture?",
+"answer_value": "silver",
+"cluster": "picture",
+"fact": {
+"kind": "colour",
+"target": "picture",
+"value": "silver"
+},
+"kind": "vl",
+"image": "gqa_img/2408348.jpg"
+},
+{
+"id": "01798814",
+"image_id": "2403139",
+"question": "What color is the table?",
+"answer_value": "brown",
+"cluster": "table",
+"fact": {
+"kind": "colour",
+"target": "table",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2403139.jpg"
+},
+{
+"id": "0080259",
+"image_id": "2326165",
+"question": "What is the color of the leaves?",
+"answer_value": "red",
+"cluster": "leaves",
+"fact": {
+"kind": "colour",
+"target": "leaves",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2326165.jpg"
+},
+{
+"id": "00548297",
+"image_id": "2374156",
+"question": "The liquid is what color?",
+"answer_value": "brown",
+"cluster": "liquid",
+"fact": {
+"kind": "colour",
+"target": "liquid",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2374156.jpg"
+},
+{
+"id": "06613979",
+"image_id": "2338337",
+"question": "What color is the poodle?",
+"answer_value": "black",
+"cluster": "poodle",
+"fact": {
+"kind": "colour",
+"target": "poodle",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2338337.jpg"
+},
+{
+"id": "0896456",
+"image_id": "2415834",
+"question": "What is the color of the open umbrella?",
+"answer_value": "white",
+"cluster": "umbrella",
+"fact": {
+"kind": "colour",
+"target": "open umbrella",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2415834.jpg"
+},
+{
+"id": "08313825",
+"image_id": "2326152",
+"question": "What color is the tent?",
+"answer_value": "blue",
+"cluster": "tent",
+"fact": {
+"kind": "colour",
+"target": "tent",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2326152.jpg"
+},
+{
+"id": "06209573",
+"image_id": "2391035",
+"question": "What color is the backpack?",
+"answer_value": "black",
+"cluster": "backpack",
+"fact": {
+"kind": "colour",
+"target": "backpack",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2391035.jpg"
+},
+{
+"id": "10823976",
+"image_id": "2385928",
+"question": "What color is the suit made of leather?",
+"answer_value": "yellow",
+"cluster": "leather",
+"fact": {
+"kind": "colour",
+"target": "suit made of leather",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2385928.jpg"
+},
+{
+"id": "08908717",
+"image_id": "2331397",
+"question": "What is the color of the trousers?",
+"answer_value": "red",
+"cluster": "trousers",
+"fact": {
+"kind": "colour",
+"target": "trousers",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2331397.jpg"
+},
+{
+"id": "06597251",
+"image_id": "2363014",
+"question": "What is the color of the coat?",
+"answer_value": "black",
+"cluster": "coat",
+"fact": {
+"kind": "colour",
+"target": "coat",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2363014.jpg"
+},
+{
+"id": "13375434",
+"image_id": "2377444",
+"question": "Which color is the shirt?",
+"answer_value": "blue",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2377444.jpg"
+},
+{
+"id": "18725090",
+"image_id": "2399708",
+"question": "Which color is the sand?",
+"answer_value": "brown",
+"cluster": "sand",
+"fact": {
+"kind": "colour",
+"target": "sand",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2399708.jpg"
+},
+{
+"id": "14852754",
+"image_id": "2324356",
+"question": "What color is the shirt?",
+"answer_value": "white",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2324356.jpg"
+},
+{
+"id": "07523028",
+"image_id": "2318715",
+"question": "What is the color of the hair?",
+"answer_value": "red",
+"cluster": "hair",
+"fact": {
+"kind": "colour",
+"target": "hair",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2318715.jpg"
+},
+{
+"id": "15656852",
+"image_id": "2353932",
+"question": "What color is the shirt?",
+"answer_value": "white",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2353932.jpg"
+},
+{
+"id": "0840526",
+"image_id": "2398751",
+"question": "What is the color of the cat that is sitting down?",
+"answer_value": "orange",
+"cluster": "down",
+"fact": {
+"kind": "colour",
+"target": "cat that is sitting down",
+"value": "orange"
+},
+"kind": "vl",
+"image": "gqa_img/2398751.jpg"
+},
+{
+"id": "03441887",
+"image_id": "2319001",
+"question": "Which color is the hat?",
+"answer_value": "black",
+"cluster": "hat",
+"fact": {
+"kind": "colour",
+"target": "hat",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2319001.jpg"
+},
+{
+"id": "03389796",
+"image_id": "2372231",
+"question": "What is the color of the dishwasher on the right?",
+"answer_value": "black",
+"cluster": "right",
+"fact": {
+"kind": "colour",
+"target": "dishwasher on the right",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2372231.jpg"
+},
+{
+"id": "1045570",
+"image_id": "2355063",
+"question": "What color is the large vehicle?",
+"answer_value": "blue",
+"cluster": "vehicle",
+"fact": {
+"kind": "colour",
+"target": "large vehicle",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2355063.jpg"
+},
+{
+"id": "08146181",
+"image_id": "713525",
+"question": "What color is the umbrella?",
+"answer_value": "orange",
+"cluster": "umbrella",
+"fact": {
+"kind": "colour",
+"target": "umbrella",
+"value": "orange"
+},
+"kind": "vl",
+"image": "gqa_img/713525.jpg"
+},
+{
+"id": "11600526",
+"image_id": "2410707",
+"question": "What is the color of the colorful coat?",
+"answer_value": "blue",
+"cluster": "coat",
+"fact": {
+"kind": "colour",
+"target": "colorful coat",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2410707.jpg"
+},
+{
+"id": "071025454",
+"image_id": "2365400",
+"question": "What is the color of the mat?",
+"answer_value": "blue",
+"cluster": "mat",
+"fact": {
+"kind": "colour",
+"target": "mat",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2365400.jpg"
+},
+{
+"id": "17423906",
+"image_id": "2364537",
+"question": "What color is the fur?",
+"answer_value": "black",
+"cluster": "fur",
+"fact": {
+"kind": "colour",
+"target": "fur",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2364537.jpg"
+},
+{
+"id": "15129192",
+"image_id": "2358667",
+"question": "What color is the round ball?",
+"answer_value": "green",
+"cluster": "ball",
+"fact": {
+"kind": "colour",
+"target": "round ball",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2358667.jpg"
+},
+{
+"id": "04298386",
+"image_id": "2365330",
+"question": "What is the color of the counter?",
+"answer_value": "black",
+"cluster": "counter",
+"fact": {
+"kind": "colour",
+"target": "counter",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2365330.jpg"
+},
+{
+"id": "069596",
+"image_id": "2323927",
+"question": "What color is the blanket?",
+"answer_value": "tan",
+"cluster": "blanket",
+"fact": {
+"kind": "colour",
+"target": "blanket",
+"value": "tan"
+},
+"kind": "vl",
+"image": "gqa_img/2323927.jpg"
+},
+{
+"id": "01325880",
+"image_id": "2340567",
+"question": "What is the color of the gloves?",
+"answer_value": "blue",
+"cluster": "gloves",
+"fact": {
+"kind": "colour",
+"target": "gloves",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2340567.jpg"
+},
+{
+"id": "02739576",
+"image_id": "2368453",
+"question": "What color is the bench?",
+"answer_value": "brown",
+"cluster": "bench",
+"fact": {
+"kind": "colour",
+"target": "bench",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2368453.jpg"
+},
+{
+"id": "05866327",
+"image_id": "2413617",
+"question": "The floor has what color?",
+"answer_value": "black",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "floor",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2413617.jpg"
+},
+{
+"id": "16511317",
+"image_id": "2354070",
+"question": "Which color is the blanket?",
+"answer_value": "yellow",
+"cluster": "blanket",
+"fact": {
+"kind": "colour",
+"target": "blanket",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2354070.jpg"
+},
+{
+"id": "01777095",
+"image_id": "2416106",
+"question": "What is the color of the sky?",
+"answer_value": "gray",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "sky",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2416106.jpg"
+},
+{
+"id": "06386542",
+"image_id": "2383846",
+"question": "What color is the sky?",
+"answer_value": "gray",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "sky",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2383846.jpg"
+},
+{
+"id": "19102148",
+"image_id": "2333346",
+"question": "What color is the street sign?",
+"answer_value": "blue",
+"cluster": "sign",
+"fact": {
+"kind": "colour",
+"target": "street sign",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2333346.jpg"
+},
+{
+"id": "17516668",
+"image_id": "2332777",
+"question": "What is the color of the plate made of wood?",
+"answer_value": "brown",
+"cluster": "wood",
+"fact": {
+"kind": "colour",
+"target": "plate made of wood",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2332777.jpg"
+},
+{
+"id": "03536483",
+"image_id": "3463",
+"question": "What color is the balcony?",
+"answer_value": "green",
+"cluster": "balcony",
+"fact": {
+"kind": "colour",
+"target": "balcony",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/3463.jpg"
+},
+{
+"id": "16465518",
+"image_id": "2343428",
+"question": "What color is the round clock?",
+"answer_value": "white",
+"cluster": "clock",
+"fact": {
+"kind": "colour",
+"target": "round clock",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2343428.jpg"
+},
+{
+"id": "16285877",
+"image_id": "2405773",
+"question": "What color is the glove?",
+"answer_value": "blue",
+"cluster": "glove",
+"fact": {
+"kind": "colour",
+"target": "glove",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2405773.jpg"
+},
+{
+"id": "03833645",
+"image_id": "285669",
+"question": "What color is the outfit?",
+"answer_value": "red",
+"cluster": "outfit",
+"fact": {
+"kind": "colour",
+"target": "outfit",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/285669.jpg"
+},
+{
+"id": "0630804",
+"image_id": "2356347",
+"question": "What color is the shirt?",
+"answer_value": "white",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2356347.jpg"
+},
+{
+"id": "04490251",
+"image_id": "2341833",
+"question": "What color is the pillow?",
+"answer_value": "black",
+"cluster": "pillow",
+"fact": {
+"kind": "colour",
+"target": "pillow",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2341833.jpg"
+},
+{
+"id": "09149554",
+"image_id": "2376017",
+"question": "The floor has what color?",
+"answer_value": "gray",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "floor",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2376017.jpg"
+},
+{
+"id": "18247735",
+"image_id": "2397558",
+"question": "Which color is the train?",
+"answer_value": "gray",
+"cluster": "train",
+"fact": {
+"kind": "colour",
+"target": "train",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2397558.jpg"
+},
+{
+"id": "02536700",
+"image_id": "2376366",
+"question": "What color is the luggage?",
+"answer_value": "blue",
+"cluster": "luggage",
+"fact": {
+"kind": "colour",
+"target": "luggage",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2376366.jpg"
+},
+{
+"id": "07424996",
+"image_id": "2401066",
+"question": "What color is the sky?",
+"answer_value": "gray",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "sky",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2401066.jpg"
+},
+{
+"id": "14315449",
+"image_id": "2316785",
+"question": "What is the color of the sweater?",
+"answer_value": "white",
+"cluster": "sweater",
+"fact": {
+"kind": "colour",
+"target": "sweater",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2316785.jpg"
+},
+{
+"id": "08656300",
+"image_id": "2364827",
+"question": "What color is the shirt?",
+"answer_value": "green",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2364827.jpg"
+},
+{
+"id": "17577366",
+"image_id": "2330440",
+"question": "What color is the bucket in the middle?",
+"answer_value": "blue",
+"cluster": "middle",
+"fact": {
+"kind": "colour",
+"target": "bucket in the middle",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2330440.jpg"
+},
+{
+"id": "15195995",
+"image_id": "2322290",
+"question": "What is the color of the pants?",
+"answer_value": "pink",
+"cluster": "pants",
+"fact": {
+"kind": "colour",
+"target": "pants",
+"value": "pink"
+},
+"kind": "vl",
+"image": "gqa_img/2322290.jpg"
+},
+{
+"id": "14929416",
+"image_id": "2338244",
+"question": "Which color is the traffic sign?",
+"answer_value": "black",
+"cluster": "sign",
+"fact": {
+"kind": "colour",
+"target": "traffic sign",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2338244.jpg"
+},
+{
+"id": "01425319",
+"image_id": "2325973",
+"question": "What color is the jacket?",
+"answer_value": "blue",
+"cluster": "jacket",
+"fact": {
+"kind": "colour",
+"target": "jacket",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2325973.jpg"
+},
+{
+"id": "14919072",
+"image_id": "2321361",
+"question": "What color is the liquid?",
+"answer_value": "pink",
+"cluster": "liquid",
+"fact": {
+"kind": "colour",
+"target": "liquid",
+"value": "pink"
+},
+"kind": "vl",
+"image": "gqa_img/2321361.jpg"
+},
+{
+"id": "14346302",
+"image_id": "2410107",
+"question": "Which color is the ground?",
+"answer_value": "green",
+"cluster": "ground",
+"fact": {
+"kind": "colour",
+"target": "ground",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2410107.jpg"
+},
+{
+"id": "13301000",
+"image_id": "2385286",
+"question": "Which color is the truck?",
+"answer_value": "orange",
+"cluster": "truck",
+"fact": {
+"kind": "colour",
+"target": "truck",
+"value": "orange"
+},
+"kind": "vl",
+"image": "gqa_img/2385286.jpg"
+},
+{
+"id": "03892347",
+"image_id": "2325680",
+"question": "What is the color of the words?",
+"answer_value": "red",
+"cluster": "words",
+"fact": {
+"kind": "colour",
+"target": "words",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2325680.jpg"
+},
+{
+"id": "0655412",
+"image_id": "2382930",
+"question": "Which color is the clock?",
+"answer_value": "brown",
+"cluster": "clock",
+"fact": {
+"kind": "colour",
+"target": "clock",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2382930.jpg"
+},
+{
+"id": "10719195",
+"image_id": "2410097",
+"question": "What color is the floor?",
+"answer_value": "black",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "floor",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2410097.jpg"
+},
+{
+"id": "181224",
+"image_id": "1591808",
+"question": "Which color is the hair dryer?",
+"answer_value": "pink",
+"cluster": "dryer",
+"fact": {
+"kind": "colour",
+"target": "hair dryer",
+"value": "pink"
+},
+"kind": "vl",
+"image": "gqa_img/1591808.jpg"
+},
+{
+"id": "181035531",
+"image_id": "2344308",
+"question": "What color is the jersey?",
+"answer_value": "blue",
+"cluster": "jersey",
+"fact": {
+"kind": "colour",
+"target": "jersey",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2344308.jpg"
+},
+{
+"id": "15777067",
+"image_id": "2329912",
+"question": "What color is the window?",
+"answer_value": "black",
+"cluster": "window",
+"fact": {
+"kind": "colour",
+"target": "window",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2329912.jpg"
+},
+{
+"id": "09463186",
+"image_id": "2396213",
+"question": "Which color is the water?",
+"answer_value": "white",
+"cluster": "water",
+"fact": {
+"kind": "colour",
+"target": "water",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2396213.jpg"
+},
+{
+"id": "04600196",
+"image_id": "2322219",
+"question": "What is the color of the shirt?",
+"answer_value": "brown",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2322219.jpg"
+},
+{
+"id": "00837764",
+"image_id": "2338687",
+"question": "Which color is the book?",
+"answer_value": "blue",
+"cluster": "book",
+"fact": {
+"kind": "colour",
+"target": "book",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2338687.jpg"
+},
+{
+"id": "00511292",
+"image_id": "2353739",
+"question": "Which color is the tail?",
+"answer_value": "brown",
+"cluster": "tail",
+"fact": {
+"kind": "colour",
+"target": "tail",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2353739.jpg"
+},
+{
+"id": "11919354",
+"image_id": "2357303",
+"question": "What is the color of the sticker?",
+"answer_value": "black",
+"cluster": "sticker",
+"fact": {
+"kind": "colour",
+"target": "sticker",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2357303.jpg"
+},
+{
+"id": "06653130",
+"image_id": "2340481",
+"question": "Which color is the dirt?",
+"answer_value": "orange",
+"cluster": "dirt",
+"fact": {
+"kind": "colour",
+"target": "dirt",
+"value": "orange"
+},
+"kind": "vl",
+"image": "gqa_img/2340481.jpg"
+},
+{
+"id": "08193754",
+"image_id": "2387145",
+"question": "What color is the cap?",
+"answer_value": "red",
+"cluster": "cap",
+"fact": {
+"kind": "colour",
+"target": "cap",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2387145.jpg"
+},
+{
+"id": "0042671",
+"image_id": "2316347",
+"question": "What color is the necktie?",
+"answer_value": "black",
+"cluster": "necktie",
+"fact": {
+"kind": "colour",
+"target": "necktie",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2316347.jpg"
+},
+{
+"id": "14232295",
+"image_id": "2373801",
+"question": "What color is the jacket?",
+"answer_value": "black",
+"cluster": "jacket",
+"fact": {
+"kind": "colour",
+"target": "jacket",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2373801.jpg"
+},
+{
+"id": "18331254",
+"image_id": "2392332",
+"question": "What color is the ski?",
+"answer_value": "black",
+"cluster": "ski",
+"fact": {
+"kind": "colour",
+"target": "ski",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2392332.jpg"
+},
+{
+"id": "14632669",
+"image_id": "2339947",
+"question": "What is the color of the shirt?",
+"answer_value": "blue",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2339947.jpg"
+},
+{
+"id": "1696765",
+"image_id": "2416967",
+"question": "Which color is the thick rope?",
+"answer_value": "yellow",
+"cluster": "rope",
+"fact": {
+"kind": "colour",
+"target": "thick rope",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2416967.jpg"
+},
+{
+"id": "0558091",
+"image_id": "2407806",
+"question": "Which color is the small beak?",
+"answer_value": "gray",
+"cluster": "beak",
+"fact": {
+"kind": "colour",
+"target": "small beak",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2407806.jpg"
+},
+{
+"id": "12702223",
+"image_id": "2367121",
+"question": "What color is the shirt?",
+"answer_value": "brown",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2367121.jpg"
+},
+{
+"id": "00700005",
+"image_id": "2347879",
+"question": "What is the color of the pillow?",
+"answer_value": "black",
+"cluster": "pillow",
+"fact": {
+"kind": "colour",
+"target": "pillow",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2347879.jpg"
+},
+{
+"id": "08348816",
+"image_id": "2343539",
+"question": "What is the color of the dog?",
+"answer_value": "gray",
+"cluster": "dog",
+"fact": {
+"kind": "colour",
+"target": "dog",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2343539.jpg"
+},
+{
+"id": "05226217",
+"image_id": "2334503",
+"question": "Which color is the lamp?",
+"answer_value": "white",
+"cluster": "lamp",
+"fact": {
+"kind": "colour",
+"target": "lamp",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2334503.jpg"
+},
+{
+"id": "08295051",
+"image_id": "2394145",
+"question": "What color is the box?",
+"answer_value": "gray",
+"cluster": "box",
+"fact": {
+"kind": "colour",
+"target": "box",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2394145.jpg"
+},
+{
+"id": "06911188",
+"image_id": "1160171",
+"question": "What is the color of the chairs?",
+"answer_value": "white",
+"cluster": "chairs",
+"fact": {
+"kind": "colour",
+"target": "chairs",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/1160171.jpg"
+},
+{
+"id": "07103400",
+"image_id": "2363512",
+"question": "Which color is the shirt?",
+"answer_value": "pink",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "pink"
+},
+"kind": "vl",
+"image": "gqa_img/2363512.jpg"
+},
+{
+"id": "12256191",
+"image_id": "2387152",
+"question": "What color is the cap?",
+"answer_value": "white",
+"cluster": "cap",
+"fact": {
+"kind": "colour",
+"target": "cap",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2387152.jpg"
+},
+{
+"id": "06822541",
+"image_id": "2375759",
+"question": "What color is the backpack?",
+"answer_value": "black",
+"cluster": "backpack",
+"fact": {
+"kind": "colour",
+"target": "backpack",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2375759.jpg"
+},
+{
+"id": "19845986",
+"image_id": "2409415",
+"question": "What color is the sea?",
+"answer_value": "gray",
+"cluster": "sea",
+"fact": {
+"kind": "colour",
+"target": "sea",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2409415.jpg"
+},
+{
+"id": "06367331",
+"image_id": "2355932",
+"question": "What color is the cloudy sky?",
+"answer_value": "gray",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "cloudy sky",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2355932.jpg"
+},
+{
+"id": "04645482",
+"image_id": "2334349",
+"question": "Which color is the umbrella?",
+"answer_value": "white",
+"cluster": "umbrella",
+"fact": {
+"kind": "colour",
+"target": "umbrella",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2334349.jpg"
+},
+{
+"id": "04481097",
+"image_id": "2399903",
+"question": "What color is the road?",
+"answer_value": "brown",
+"cluster": "road",
+"fact": {
+"kind": "colour",
+"target": "road",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2399903.jpg"
+},
+{
+"id": "163002",
+"image_id": "2357520",
+"question": "What color is the shirt?",
+"answer_value": "blue",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2357520.jpg"
+},
+{
+"id": "001055399",
+"image_id": "2407596",
+"question": "Which color is the frisbee that is in the top?",
+"answer_value": "white",
+"cluster": "top",
+"fact": {
+"kind": "colour",
+"target": "frisbee that is in the top",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2407596.jpg"
+},
+{
+"id": "17956243",
+"image_id": "2355318",
+"question": "What is the color of the hair?",
+"answer_value": "brown",
+"cluster": "hair",
+"fact": {
+"kind": "colour",
+"target": "hair",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2355318.jpg"
+},
+{
+"id": "10812477",
+"image_id": "4450",
+"question": "What color is the sky?",
+"answer_value": "white",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "sky",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/4450.jpg"
+},
+{
+"id": "18419129",
+"image_id": "2357175",
+"question": "What is the color of the beach?",
+"answer_value": "tan",
+"cluster": "beach",
+"fact": {
+"kind": "colour",
+"target": "beach",
+"value": "tan"
+},
+"kind": "vl",
+"image": "gqa_img/2357175.jpg"
+},
+{
+"id": "1324866",
+"image_id": "2383084",
+"question": "What color is the hat?",
+"answer_value": "tan",
+"cluster": "hat",
+"fact": {
+"kind": "colour",
+"target": "hat",
+"value": "tan"
+},
+"kind": "vl",
+"image": "gqa_img/2383084.jpg"
+},
+{
+"id": "02931202",
+"image_id": "2354781",
+"question": "What color is the football in the middle?",
+"answer_value": "green",
+"cluster": "middle",
+"fact": {
+"kind": "colour",
+"target": "football in the middle",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2354781.jpg"
+},
+{
+"id": "09643805",
+"image_id": "2417279",
+"question": "What is the color of the jacket?",
+"answer_value": "pink",
+"cluster": "jacket",
+"fact": {
+"kind": "colour",
+"target": "jacket",
+"value": "pink"
+},
+"kind": "vl",
+"image": "gqa_img/2417279.jpg"
+},
+{
+"id": "1152222",
+"image_id": "2363525",
+"question": "Which color is the street sign?",
+"answer_value": "white",
+"cluster": "sign",
+"fact": {
+"kind": "colour",
+"target": "street sign",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2363525.jpg"
+},
+{
+"id": "10279667",
+"image_id": "2409817",
+"question": "What color is the toilet made of porcelain?",
+"answer_value": "white",
+"cluster": "porcelain",
+"fact": {
+"kind": "colour",
+"target": "toilet made of porcelain",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2409817.jpg"
+},
+{
+"id": "0086139",
+"image_id": "2324459",
+"question": "What is the color of the shirt that is not long sleeved?",
+"answer_value": "green",
+"cluster": "sleeved",
+"fact": {
+"kind": "colour",
+"target": "shirt that is not long sleeved",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2324459.jpg"
+},
+{
+"id": "17264843",
+"image_id": "2326558",
+"question": "What color is the garbage bin?",
+"answer_value": "blue",
+"cluster": "bin",
+"fact": {
+"kind": "colour",
+"target": "garbage bin",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2326558.jpg"
+},
+{
+"id": "05533577",
+"image_id": "2360821",
+"question": "What color is the shirt?",
+"answer_value": "white",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2360821.jpg"
+},
+{
+"id": "05729473",
+"image_id": "2375139",
+"question": "What is the color of the bowl?",
+"answer_value": "gray",
+"cluster": "bowl",
+"fact": {
+"kind": "colour",
+"target": "bowl",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2375139.jpg"
+},
+{
+"id": "19398757",
+"image_id": "3167",
+"question": "What color is the shirt?",
+"answer_value": "red",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/3167.jpg"
+},
+{
+"id": "041007872",
+"image_id": "2354805",
+"question": "Which color is the shirt?",
+"answer_value": "white",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2354805.jpg"
+},
+{
+"id": "05777532",
+"image_id": "2377078",
+"question": "What color is the blanket?",
+"answer_value": "blue",
+"cluster": "blanket",
+"fact": {
+"kind": "colour",
+"target": "blanket",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2377078.jpg"
+},
+{
+"id": "13884139",
+"image_id": "2411343",
+"question": "What is the color of the chair in the bottom?",
+"answer_value": "blue",
+"cluster": "bottom",
+"fact": {
+"kind": "colour",
+"target": "chair in the bottom",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2411343.jpg"
+},
+{
+"id": "14684907",
+"image_id": "2372176",
+"question": "What color is the platter?",
+"answer_value": "blue",
+"cluster": "platter",
+"fact": {
+"kind": "colour",
+"target": "platter",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2372176.jpg"
+},
+{
+"id": "11912716",
+"image_id": "2318360",
+"question": "What color is the shirt?",
+"answer_value": "blue",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2318360.jpg"
+},
+{
+"id": "19742934",
+"image_id": "2369151",
+"question": "What color is the shirt?",
+"answer_value": "black",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2369151.jpg"
+},
+{
+"id": "19544039",
+"image_id": "2338701",
+"question": "The door has what color?",
+"answer_value": "green",
+"cluster": "door",
+"fact": {
+"kind": "colour",
+"target": "door",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2338701.jpg"
+},
+{
+"id": "15821683",
+"image_id": "2350255",
+"question": "Which color is the carpet?",
+"answer_value": "brown",
+"cluster": "carpet",
+"fact": {
+"kind": "colour",
+"target": "carpet",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2350255.jpg"
+},
+{
+"id": "18787728",
+"image_id": "2387274",
+"question": "Which color is the striped umbrella?",
+"answer_value": "blue",
+"cluster": "umbrella",
+"fact": {
+"kind": "colour",
+"target": "striped umbrella",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2387274.jpg"
+},
+{
+"id": "15707449",
+"image_id": "2333747",
+"question": "The towel has what color?",
+"answer_value": "red",
+"cluster": "towel",
+"fact": {
+"kind": "colour",
+"target": "towel",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2333747.jpg"
+},
+{
+"id": "0652307",
+"image_id": "2381015",
+"question": "What is the color of the garbage bin?",
+"answer_value": "black",
+"cluster": "bin",
+"fact": {
+"kind": "colour",
+"target": "garbage bin",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2381015.jpg"
+},
+{
+"id": "09403275",
+"image_id": "2366544",
+"question": "What color is the truck on the left?",
+"answer_value": "red",
+"cluster": "left",
+"fact": {
+"kind": "colour",
+"target": "truck on the left",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2366544.jpg"
+},
+{
+"id": "04596614",
+"image_id": "2389891",
+"question": "Which color is the lid?",
+"answer_value": "white",
+"cluster": "lid",
+"fact": {
+"kind": "colour",
+"target": "lid",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2389891.jpg"
+},
+{
+"id": "09936922",
+"image_id": "2665",
+"question": "What is the color of the sky?",
+"answer_value": "gray",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "sky",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2665.jpg"
+},
+{
+"id": "19204106",
+"image_id": "2347433",
+"question": "What color is the door?",
+"answer_value": "green",
+"cluster": "door",
+"fact": {
+"kind": "colour",
+"target": "door",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2347433.jpg"
+},
+{
+"id": "09291759",
+"image_id": "2409496",
+"question": "What color is the door that is not closed?",
+"answer_value": "brown",
+"cluster": "closed",
+"fact": {
+"kind": "colour",
+"target": "door that is not closed",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2409496.jpg"
+},
+{
+"id": "061047694",
+"image_id": "40",
+"question": "What color is the table?",
+"answer_value": "blue",
+"cluster": "table",
+"fact": {
+"kind": "colour",
+"target": "table",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/40.jpg"
+},
+{
+"id": "07615763",
+"image_id": "2342948",
+"question": "What is the color of the dirt?",
+"answer_value": "red",
+"cluster": "dirt",
+"fact": {
+"kind": "colour",
+"target": "dirt",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2342948.jpg"
+},
+{
+"id": "12446290",
+"image_id": "2352355",
+"question": "Which color is the bandana?",
+"answer_value": "red",
+"cluster": "bandana",
+"fact": {
+"kind": "colour",
+"target": "bandana",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2352355.jpg"
+},
+{
+"id": "18177083",
+"image_id": "2391222",
+"question": "What color is the train?",
+"answer_value": "yellow",
+"cluster": "train",
+"fact": {
+"kind": "colour",
+"target": "train",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2391222.jpg"
+},
+{
+"id": "01337207",
+"image_id": "2341893",
+"question": "What is the color of the suit?",
+"answer_value": "green",
+"cluster": "suit",
+"fact": {
+"kind": "colour",
+"target": "suit",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2341893.jpg"
+},
+{
+"id": "06607092",
+"image_id": "2390760",
+"question": "What is the color of the bowl?",
+"answer_value": "silver",
+"cluster": "bowl",
+"fact": {
+"kind": "colour",
+"target": "bowl",
+"value": "silver"
+},
+"kind": "vl",
+"image": "gqa_img/2390760.jpg"
+},
+{
+"id": "1296212",
+"image_id": "2353614",
+"question": "The shirt has what color?",
+"answer_value": "white",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2353614.jpg"
+},
+{
+"id": "091012218",
+"image_id": "2359972",
+"question": "Which color is the ground?",
+"answer_value": "tan",
+"cluster": "ground",
+"fact": {
+"kind": "colour",
+"target": "ground",
+"value": "tan"
+},
+"kind": "vl",
+"image": "gqa_img/2359972.jpg"
+},
+{
+"id": "06737240",
+"image_id": "2335930",
+"question": "What color is the shirt?",
+"answer_value": "brown",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2335930.jpg"
+},
+{
+"id": "05165343",
+"image_id": "2396961",
+"question": "Which color is the sky?",
+"answer_value": "blue",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "sky",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2396961.jpg"
+},
+{
+"id": "11825872",
+"image_id": "2411328",
+"question": "What is the color of the fence on the left of the photo?",
+"answer_value": "blue",
+"cluster": "photo",
+"fact": {
+"kind": "colour",
+"target": "fence on the left of the photo",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2411328.jpg"
+},
+{
+"id": "061051301",
+"image_id": "2331583",
+"question": "What color is the floor?",
+"answer_value": "white",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "floor",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2331583.jpg"
+},
+{
+"id": "13779427",
+"image_id": "2407742",
+"question": "What color is the ceiling?",
+"answer_value": "black",
+"cluster": "ceiling",
+"fact": {
+"kind": "colour",
+"target": "ceiling",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2407742.jpg"
+},
+{
+"id": "10462353",
+"image_id": "2360657",
+"question": "What color is the bed?",
+"answer_value": "white",
+"cluster": "bed",
+"fact": {
+"kind": "colour",
+"target": "bed",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2360657.jpg"
+},
+{
+"id": "19946000",
+"image_id": "2409751",
+"question": "What is the color of the letters?",
+"answer_value": "white",
+"cluster": "letters",
+"fact": {
+"kind": "colour",
+"target": "letters",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2409751.jpg"
+},
+{
+"id": "07126158",
+"image_id": "410",
+"question": "What is the color of the jacket?",
+"answer_value": "gray",
+"cluster": "jacket",
+"fact": {
+"kind": "colour",
+"target": "jacket",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/410.jpg"
+},
+{
+"id": "12470721",
+"image_id": "2360538",
+"question": "Which color is the cap?",
+"answer_value": "blue",
+"cluster": "cap",
+"fact": {
+"kind": "colour",
+"target": "cap",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2360538.jpg"
+},
+{
+"id": "12552129",
+"image_id": "2327466",
+"question": "What color is the lid?",
+"answer_value": "pink",
+"cluster": "lid",
+"fact": {
+"kind": "colour",
+"target": "lid",
+"value": "pink"
+},
+"kind": "vl",
+"image": "gqa_img/2327466.jpg"
+},
+{
+"id": "165218",
+"image_id": "2396175",
+"question": "What is the color of the short shorts?",
+"answer_value": "gray",
+"cluster": "shorts",
+"fact": {
+"kind": "colour",
+"target": "short shorts",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2396175.jpg"
+},
+{
+"id": "10632775",
+"image_id": "2370713",
+"question": "What color is the surfboard?",
+"answer_value": "white",
+"cluster": "surfboard",
+"fact": {
+"kind": "colour",
+"target": "surfboard",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2370713.jpg"
+},
+{
+"id": "12573077",
+"image_id": "2395290",
+"question": "What is the color of the umbrella in the top part of the photo?",
+"answer_value": "green",
+"cluster": "photo",
+"fact": {
+"kind": "colour",
+"target": "umbrella in the top part of the photo",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2395290.jpg"
+},
+{
+"id": "01659885",
+"image_id": "2373083",
+"question": "What is the color of the shirt?",
+"answer_value": "gray",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2373083.jpg"
+},
+{
+"id": "18202254",
+"image_id": "2397731",
+"question": "What color is the shoe made of rubber?",
+"answer_value": "blue",
+"cluster": "rubber",
+"fact": {
+"kind": "colour",
+"target": "shoe made of rubber",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2397731.jpg"
+},
+{
+"id": "05724799",
+"image_id": "2339895",
+"question": "Which color is the shirt?",
+"answer_value": "yellow",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2339895.jpg"
+},
+{
+"id": "07400570",
+"image_id": "2390735",
+"question": "What is the color of the sky?",
+"answer_value": "white",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "sky",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2390735.jpg"
+},
+{
+"id": "02794422",
+"image_id": "2366422",
+"question": "Which color is the frisbee on the right of the picture?",
+"answer_value": "orange",
+"cluster": "picture",
+"fact": {
+"kind": "colour",
+"target": "frisbee on the right of the picture",
+"value": "orange"
+},
+"kind": "vl",
+"image": "gqa_img/2366422.jpg"
+},
+{
+"id": "16482066",
+"image_id": "2335249",
+"question": "What is the color of the headband?",
+"answer_value": "white",
+"cluster": "headband",
+"fact": {
+"kind": "colour",
+"target": "headband",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2335249.jpg"
+},
+{
+"id": "19760946",
+"image_id": "2372768",
+"question": "What color is the table?",
+"answer_value": "black",
+"cluster": "table",
+"fact": {
+"kind": "colour",
+"target": "table",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2372768.jpg"
+},
+{
+"id": "19242991",
+"image_id": "2387932",
+"question": "What is the color of the table?",
+"answer_value": "brown",
+"cluster": "table",
+"fact": {
+"kind": "colour",
+"target": "table",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2387932.jpg"
+},
+{
+"id": "1780018",
+"image_id": "2413048",
+"question": "Which color is the floor?",
+"answer_value": "red",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "floor",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2413048.jpg"
+},
+{
+"id": "18660199",
+"image_id": "2407287",
+"question": "The striped hat has what color?",
+"answer_value": "green",
+"cluster": "hat",
+"fact": {
+"kind": "colour",
+"target": "striped hat",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2407287.jpg"
+},
+{
+"id": "0552142",
+"image_id": "2406793",
+"question": "What color is the alarm clock?",
+"answer_value": "blue",
+"cluster": "clock",
+"fact": {
+"kind": "colour",
+"target": "alarm clock",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2406793.jpg"
+},
+{
+"id": "141039027",
+"image_id": "2355105",
+"question": "What color is the marker?",
+"answer_value": "red",
+"cluster": "marker",
+"fact": {
+"kind": "colour",
+"target": "marker",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2355105.jpg"
+},
+{
+"id": "18479274",
+"image_id": "2387592",
+"question": "What color is the bench?",
+"answer_value": "brown",
+"cluster": "bench",
+"fact": {
+"kind": "colour",
+"target": "bench",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2387592.jpg"
+},
+{
+"id": "11155339",
+"image_id": "2360564",
+"question": "What color is the sky?",
+"answer_value": "blue",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "sky",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2360564.jpg"
+},
+{
+"id": "17498249",
+"image_id": "2411781",
+"question": "What color is the coat?",
+"answer_value": "green",
+"cluster": "coat",
+"fact": {
+"kind": "colour",
+"target": "coat",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2411781.jpg"
+},
+{
+"id": "06419003",
+"image_id": "2400133",
+"question": "What color is the motorbike?",
+"answer_value": "blue",
+"cluster": "motorbike",
+"fact": {
+"kind": "colour",
+"target": "motorbike",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2400133.jpg"
+},
+{
+"id": "00944002",
+"image_id": "2391791",
+"question": "What color is the empty pot?",
+"answer_value": "black",
+"cluster": "pot",
+"fact": {
+"kind": "colour",
+"target": "empty pot",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2391791.jpg"
+},
+{
+"id": "01689195",
+"image_id": "2355190",
+"question": "What color is the baseball cap?",
+"answer_value": "red",
+"cluster": "cap",
+"fact": {
+"kind": "colour",
+"target": "baseball cap",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2355190.jpg"
+},
+{
+"id": "01999837",
+"image_id": "2413889",
+"question": "What color is the cap?",
+"answer_value": "black",
+"cluster": "cap",
+"fact": {
+"kind": "colour",
+"target": "cap",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2413889.jpg"
+},
+{
+"id": "02449185",
+"image_id": "2368805",
+"question": "What is the color of the door?",
+"answer_value": "gray",
+"cluster": "door",
+"fact": {
+"kind": "colour",
+"target": "door",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2368805.jpg"
+},
+{
+"id": "09696942",
+"image_id": "2355697",
+"question": "What color is the hat?",
+"answer_value": "black",
+"cluster": "hat",
+"fact": {
+"kind": "colour",
+"target": "hat",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2355697.jpg"
+},
+{
+"id": "04288546",
+"image_id": "2336662",
+"question": "What color is the candy?",
+"answer_value": "yellow",
+"cluster": "candy",
+"fact": {
+"kind": "colour",
+"target": "candy",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2336662.jpg"
+},
+{
+"id": "15448702",
+"image_id": "2388111",
+"question": "Which color is the bag made of plastic?",
+"answer_value": "white",
+"cluster": "plastic",
+"fact": {
+"kind": "colour",
+"target": "bag made of plastic",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2388111.jpg"
+},
+{
+"id": "11782684",
+"image_id": "1592593",
+"question": "What color is the tray?",
+"answer_value": "brown",
+"cluster": "tray",
+"fact": {
+"kind": "colour",
+"target": "tray",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/1592593.jpg"
+},
+{
+"id": "06942447",
+"image_id": "2348859",
+"question": "What is the color of the flag?",
+"answer_value": "blue",
+"cluster": "flag",
+"fact": {
+"kind": "colour",
+"target": "flag",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2348859.jpg"
+},
+{
+"id": "08252064",
+"image_id": "2399783",
+"question": "Which color is the candle?",
+"answer_value": "white",
+"cluster": "candle",
+"fact": {
+"kind": "colour",
+"target": "candle",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2399783.jpg"
+},
+{
+"id": "06199917",
+"image_id": "2353041",
+"question": "What color is the hair?",
+"answer_value": "brown",
+"cluster": "hair",
+"fact": {
+"kind": "colour",
+"target": "hair",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2353041.jpg"
+},
+{
+"id": "01252169",
+"image_id": "2417740",
+"question": "What is the color of the wheels?",
+"answer_value": "white",
+"cluster": "wheels",
+"fact": {
+"kind": "colour",
+"target": "wheels",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2417740.jpg"
+},
+{
+"id": "06184412",
+"image_id": "2368377",
+"question": "What is the color of the large aircraft?",
+"answer_value": "white",
+"cluster": "aircraft",
+"fact": {
+"kind": "colour",
+"target": "large aircraft",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2368377.jpg"
+},
+{
+"id": "05696129",
+"image_id": "2336016",
+"question": "What color is the belt?",
+"answer_value": "tan",
+"cluster": "belt",
+"fact": {
+"kind": "colour",
+"target": "belt",
+"value": "tan"
+},
+"kind": "vl",
+"image": "gqa_img/2336016.jpg"
+},
+{
+"id": "09556685",
+"image_id": "2390542",
+"question": "Which color is the boot?",
+"answer_value": "gray",
+"cluster": "boot",
+"fact": {
+"kind": "colour",
+"target": "boot",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2390542.jpg"
+},
+{
+"id": "08609625",
+"image_id": "2411388",
+"question": "Which color is the coat?",
+"answer_value": "blue",
+"cluster": "coat",
+"fact": {
+"kind": "colour",
+"target": "coat",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2411388.jpg"
+},
+{
+"id": "00219356",
+"image_id": "2412085",
+"question": "What color is the hair?",
+"answer_value": "brown",
+"cluster": "hair",
+"fact": {
+"kind": "colour",
+"target": "hair",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2412085.jpg"
+},
+{
+"id": "09423565",
+"image_id": "2319854",
+"question": "What is the color of the shorts?",
+"answer_value": "gray",
+"cluster": "shorts",
+"fact": {
+"kind": "colour",
+"target": "shorts",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2319854.jpg"
+},
+{
+"id": "12991753",
+"image_id": "2327796",
+"question": "What color is the fence?",
+"answer_value": "black",
+"cluster": "fence",
+"fact": {
+"kind": "colour",
+"target": "fence",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2327796.jpg"
+},
+{
+"id": "19809525",
+"image_id": "2401363",
+"question": "What color is the telephone?",
+"answer_value": "blue",
+"cluster": "telephone",
+"fact": {
+"kind": "colour",
+"target": "telephone",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2401363.jpg"
+},
+{
+"id": "08635487",
+"image_id": "2417300",
+"question": "What color is the rope in the bottom part of the picture?",
+"answer_value": "white",
+"cluster": "picture",
+"fact": {
+"kind": "colour",
+"target": "rope in the bottom part of the picture",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2417300.jpg"
+},
+{
+"id": "08137270",
+"image_id": "2363461",
+"question": "What is the color of the bag in the top part of the photo?",
+"answer_value": "brown",
+"cluster": "photo",
+"fact": {
+"kind": "colour",
+"target": "bag in the top part of the photo",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2363461.jpg"
+},
+{
+"id": "14315209",
+"image_id": "2316784",
+"question": "What color is the door?",
+"answer_value": "white",
+"cluster": "door",
+"fact": {
+"kind": "colour",
+"target": "door",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2316784.jpg"
+},
+{
+"id": "06612278",
+"image_id": "2414969",
+"question": "What color is the jacket?",
+"answer_value": "red",
+"cluster": "jacket",
+"fact": {
+"kind": "colour",
+"target": "jacket",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2414969.jpg"
+},
+{
+"id": "07380999",
+"image_id": "2383322",
+"question": "What color is the wool?",
+"answer_value": "gray",
+"cluster": "wool",
+"fact": {
+"kind": "colour",
+"target": "wool",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2383322.jpg"
+},
+{
+"id": "02366391",
+"image_id": "2383039",
+"question": "What is the color of the hat?",
+"answer_value": "brown",
+"cluster": "hat",
+"fact": {
+"kind": "colour",
+"target": "hat",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2383039.jpg"
+},
+{
+"id": "09273177",
+"image_id": "2389605",
+"question": "What is the color of the desk lamp?",
+"answer_value": "black",
+"cluster": "lamp",
+"fact": {
+"kind": "colour",
+"target": "desk lamp",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2389605.jpg"
+},
+{
+"id": "04931061",
+"image_id": "2934",
+"question": "Which color is the minivan?",
+"answer_value": "blue",
+"cluster": "minivan",
+"fact": {
+"kind": "colour",
+"target": "minivan",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2934.jpg"
+},
+{
+"id": "07856536",
+"image_id": "2383995",
+"question": "What color is the lid?",
+"answer_value": "white",
+"cluster": "lid",
+"fact": {
+"kind": "colour",
+"target": "lid",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2383995.jpg"
+},
+{
+"id": "0378990",
+"image_id": "2318013",
+"question": "What color is the rope?",
+"answer_value": "green",
+"cluster": "rope",
+"fact": {
+"kind": "colour",
+"target": "rope",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2318013.jpg"
+},
+{
+"id": "05274639",
+"image_id": "2404011",
+"question": "What is the color of the airplane?",
+"answer_value": "white",
+"cluster": "airplane",
+"fact": {
+"kind": "colour",
+"target": "airplane",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2404011.jpg"
+},
+{
+"id": "18339665",
+"image_id": "2341902",
+"question": "The car is what color?",
+"answer_value": "silver",
+"cluster": "car",
+"fact": {
+"kind": "colour",
+"target": "car",
+"value": "silver"
+},
+"kind": "vl",
+"image": "gqa_img/2341902.jpg"
+},
+{
+"id": "07495991",
+"image_id": "2375519",
+"question": "What color is the door?",
+"answer_value": "brown",
+"cluster": "door",
+"fact": {
+"kind": "colour",
+"target": "door",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2375519.jpg"
+},
+{
+"id": "11160777",
+"image_id": "2386382",
+"question": "What color is the shirt?",
+"answer_value": "gray",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2386382.jpg"
+},
+{
+"id": "15228328",
+"image_id": "2383701",
+"question": "Which color is the ball in the middle?",
+"answer_value": "blue",
+"cluster": "middle",
+"fact": {
+"kind": "colour",
+"target": "ball in the middle",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2383701.jpg"
+},
+{
+"id": "115170",
+"image_id": "2417555",
+"question": "What color is the canoe?",
+"answer_value": "silver",
+"cluster": "canoe",
+"fact": {
+"kind": "colour",
+"target": "canoe",
+"value": "silver"
+},
+"kind": "vl",
+"image": "gqa_img/2417555.jpg"
+},
+{
+"id": "07302926",
+"image_id": "2341575",
+"question": "The jacket has what color?",
+"answer_value": "blue",
+"cluster": "jacket",
+"fact": {
+"kind": "colour",
+"target": "jacket",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2341575.jpg"
+},
+{
+"id": "00368487",
+"image_id": "2396736",
+"question": "The belt is what color?",
+"answer_value": "brown",
+"cluster": "belt",
+"fact": {
+"kind": "colour",
+"target": "belt",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2396736.jpg"
+},
+{
+"id": "12947622",
+"image_id": "2338246",
+"question": "What color is the shirt?",
+"answer_value": "white",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2338246.jpg"
+},
+{
+"id": "07554073",
+"image_id": "2342633",
+"question": "What color is the grass?",
+"answer_value": "green",
+"cluster": "grass",
+"fact": {
+"kind": "colour",
+"target": "grass",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2342633.jpg"
+},
+{
+"id": "16335612",
+"image_id": "2379364",
+"question": "Which color is the bus?",
+"answer_value": "silver",
+"cluster": "bus",
+"fact": {
+"kind": "colour",
+"target": "bus",
+"value": "silver"
+},
+"kind": "vl",
+"image": "gqa_img/2379364.jpg"
+},
+{
+"id": "12306406",
+"image_id": "2412665",
+"question": "What color is the train?",
+"answer_value": "red",
+"cluster": "train",
+"fact": {
+"kind": "colour",
+"target": "train",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2412665.jpg"
+},
+{
+"id": "09884773",
+"image_id": "2382559",
+"question": "The lid has what color?",
+"answer_value": "white",
+"cluster": "lid",
+"fact": {
+"kind": "colour",
+"target": "lid",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2382559.jpg"
+},
+{
+"id": "10123961",
+"image_id": "2375947",
+"question": "What color is the table?",
+"answer_value": "red",
+"cluster": "table",
+"fact": {
+"kind": "colour",
+"target": "table",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2375947.jpg"
+},
+{
+"id": "06703229",
+"image_id": "2377892",
+"question": "What color is the logo?",
+"answer_value": "gray",
+"cluster": "logo",
+"fact": {
+"kind": "colour",
+"target": "logo",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2377892.jpg"
+},
+{
+"id": "01292529",
+"image_id": "2368690",
+"question": "What color is the fence?",
+"answer_value": "blue",
+"cluster": "fence",
+"fact": {
+"kind": "colour",
+"target": "fence",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2368690.jpg"
+},
+{
+"id": "1028793",
+"image_id": "2317163",
+"question": "What color is the shirt?",
+"answer_value": "green",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2317163.jpg"
+},
+{
+"id": "0680097",
+"image_id": "4381",
+"question": "What color is the shelf?",
+"answer_value": "black",
+"cluster": "shelf",
+"fact": {
+"kind": "colour",
+"target": "shelf",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/4381.jpg"
+},
+{
+"id": "02503533",
+"image_id": "2354354",
+"question": "Which color is the suit?",
+"answer_value": "white",
+"cluster": "suit",
+"fact": {
+"kind": "colour",
+"target": "suit",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2354354.jpg"
+},
+{
+"id": "13826991",
+"image_id": "2348832",
+"question": "What is the color of the lamp?",
+"answer_value": "black",
+"cluster": "lamp",
+"fact": {
+"kind": "colour",
+"target": "lamp",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2348832.jpg"
+},
+{
+"id": "11863433",
+"image_id": "2318141",
+"question": "What is the color of the rope?",
+"answer_value": "red",
+"cluster": "rope",
+"fact": {
+"kind": "colour",
+"target": "rope",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2318141.jpg"
+},
+{
+"id": "03250501",
+"image_id": "2409318",
+"question": "What color is the helmet?",
+"answer_value": "black",
+"cluster": "helmet",
+"fact": {
+"kind": "colour",
+"target": "helmet",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2409318.jpg"
+},
+{
+"id": "04913857",
+"image_id": "2317382",
+"question": "What is the color of the dishes?",
+"answer_value": "green",
+"cluster": "dishes",
+"fact": {
+"kind": "colour",
+"target": "dishes",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2317382.jpg"
+},
+{
+"id": "17623486",
+"image_id": "2341285",
+"question": "What color is the uniform?",
+"answer_value": "red",
+"cluster": "uniform",
+"fact": {
+"kind": "colour",
+"target": "uniform",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2341285.jpg"
+},
+{
+"id": "03131274",
+"image_id": "2402781",
+"question": "What color is the ground?",
+"answer_value": "gray",
+"cluster": "ground",
+"fact": {
+"kind": "colour",
+"target": "ground",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2402781.jpg"
+},
+{
+"id": "19625062",
+"image_id": "2411300",
+"question": "What color is the coat?",
+"answer_value": "green",
+"cluster": "coat",
+"fact": {
+"kind": "colour",
+"target": "coat",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2411300.jpg"
+},
+{
+"id": "07680810",
+"image_id": "2331453",
+"question": "Which color is the canopy?",
+"answer_value": "blue",
+"cluster": "canopy",
+"fact": {
+"kind": "colour",
+"target": "canopy",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2331453.jpg"
+},
+{
+"id": "03838027",
+"image_id": "2326339",
+"question": "What is the color of the pants?",
+"answer_value": "blue",
+"cluster": "pants",
+"fact": {
+"kind": "colour",
+"target": "pants",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2326339.jpg"
+},
+{
+"id": "00192759",
+"image_id": "2405767",
+"question": "What is the color of the basket?",
+"answer_value": "green",
+"cluster": "basket",
+"fact": {
+"kind": "colour",
+"target": "basket",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2405767.jpg"
+},
+{
+"id": "08587729",
+"image_id": "2356289",
+"question": "What color is the logo?",
+"answer_value": "white",
+"cluster": "logo",
+"fact": {
+"kind": "colour",
+"target": "logo",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2356289.jpg"
+},
+{
+"id": "161040023",
+"image_id": "2390892",
+"question": "Which color is the empty bench?",
+"answer_value": "gray",
+"cluster": "bench",
+"fact": {
+"kind": "colour",
+"target": "empty bench",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2390892.jpg"
+},
+{
+"id": "12225836",
+"image_id": "3028",
+"question": "Which color is the door?",
+"answer_value": "green",
+"cluster": "door",
+"fact": {
+"kind": "colour",
+"target": "door",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/3028.jpg"
+},
+{
+"id": "0234565",
+"image_id": "2338004",
+"question": "Which color is the shirt?",
+"answer_value": "orange",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "orange"
+},
+"kind": "vl",
+"image": "gqa_img/2338004.jpg"
+},
+{
+"id": "16944424",
+"image_id": "2328321",
+"question": "What color is the container on the left?",
+"answer_value": "black",
+"cluster": "left",
+"fact": {
+"kind": "colour",
+"target": "container on the left",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2328321.jpg"
+},
+{
+"id": "07842076",
+"image_id": "2324250",
+"question": "What color is the watch?",
+"answer_value": "gold",
+"cluster": "watch",
+"fact": {
+"kind": "colour",
+"target": "watch",
+"value": "gold"
+},
+"kind": "vl",
+"image": "gqa_img/2324250.jpg"
+},
+{
+"id": "03281098",
+"image_id": "2398863",
+"question": "What is the color of the hair?",
+"answer_value": "black",
+"cluster": "hair",
+"fact": {
+"kind": "colour",
+"target": "hair",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2398863.jpg"
+},
+{
+"id": "01121072",
+"image_id": "2344092",
+"question": "Which color is the water?",
+"answer_value": "gray",
+"cluster": "water",
+"fact": {
+"kind": "colour",
+"target": "water",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2344092.jpg"
+},
+{
+"id": "14593810",
+"image_id": "2316874",
+"question": "What color is the bowl on the left of the picture?",
+"answer_value": "gray",
+"cluster": "picture",
+"fact": {
+"kind": "colour",
+"target": "bowl on the left of the picture",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2316874.jpg"
+},
+{
+"id": "10320385",
+"image_id": "2394907",
+"question": "What color is the lid?",
+"answer_value": "black",
+"cluster": "lid",
+"fact": {
+"kind": "colour",
+"target": "lid",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2394907.jpg"
+},
+{
+"id": "19902143",
+"image_id": "2348690",
+"question": "What color is the stuffed animal?",
+"answer_value": "orange",
+"cluster": "animal",
+"fact": {
+"kind": "colour",
+"target": "stuffed animal",
+"value": "orange"
+},
+"kind": "vl",
+"image": "gqa_img/2348690.jpg"
+},
+{
+"id": "12282711",
+"image_id": "2406209",
+"question": "What color is the nose?",
+"answer_value": "brown",
+"cluster": "nose",
+"fact": {
+"kind": "colour",
+"target": "nose",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2406209.jpg"
+},
+{
+"id": "09181641",
+"image_id": "2356564",
+"question": "What is the color of the sheets?",
+"answer_value": "green",
+"cluster": "sheets",
+"fact": {
+"kind": "colour",
+"target": "sheets",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2356564.jpg"
+},
+{
+"id": "11844348",
+"image_id": "2416676",
+"question": "Which color is the jacket?",
+"answer_value": "white",
+"cluster": "jacket",
+"fact": {
+"kind": "colour",
+"target": "jacket",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2416676.jpg"
+},
+{
+"id": "09986703",
+"image_id": "2382200",
+"question": "What is the color of the large bag?",
+"answer_value": "white",
+"cluster": "bag",
+"fact": {
+"kind": "colour",
+"target": "large bag",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2382200.jpg"
+},
+{
+"id": "04558229",
+"image_id": "2333733",
+"question": "Which color is the ball?",
+"answer_value": "green",
+"cluster": "ball",
+"fact": {
+"kind": "colour",
+"target": "ball",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2333733.jpg"
+},
+{
+"id": "0078230",
+"image_id": "2400848",
+"question": "What color is the tie?",
+"answer_value": "black",
+"cluster": "tie",
+"fact": {
+"kind": "colour",
+"target": "tie",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2400848.jpg"
+},
+{
+"id": "1014395",
+"image_id": "2399994",
+"question": "What is the color of the bear that is walking?",
+"answer_value": "black",
+"cluster": "walking",
+"fact": {
+"kind": "colour",
+"target": "bear that is walking",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2399994.jpg"
+},
+{
+"id": "18215778",
+"image_id": "285953",
+"question": "What color is the rug?",
+"answer_value": "green",
+"cluster": "rug",
+"fact": {
+"kind": "colour",
+"target": "rug",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/285953.jpg"
+},
+{
+"id": "02581799",
+"image_id": "2320987",
+"question": "What color is the nose?",
+"answer_value": "pink",
+"cluster": "nose",
+"fact": {
+"kind": "colour",
+"target": "nose",
+"value": "pink"
+},
+"kind": "vl",
+"image": "gqa_img/2320987.jpg"
+},
+{
+"id": "19529900",
+"image_id": "2411498",
+"question": "What color is the frisbee?",
+"answer_value": "white",
+"cluster": "frisbee",
+"fact": {
+"kind": "colour",
+"target": "frisbee",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2411498.jpg"
+},
+{
+"id": "03596239",
+"image_id": "2399588",
+"question": "What color is the rug?",
+"answer_value": "brown",
+"cluster": "rug",
+"fact": {
+"kind": "colour",
+"target": "rug",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2399588.jpg"
+},
+{
+"id": "13117696",
+"image_id": "2333860",
+"question": "Which color is the boot?",
+"answer_value": "black",
+"cluster": "boot",
+"fact": {
+"kind": "colour",
+"target": "boot",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2333860.jpg"
+},
+{
+"id": "1850505",
+"image_id": "2318909",
+"question": "What is the color of the sweater?",
+"answer_value": "gray",
+"cluster": "sweater",
+"fact": {
+"kind": "colour",
+"target": "sweater",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2318909.jpg"
+},
+{
+"id": "17565131",
+"image_id": "2350132",
+"question": "The tablecloth has what color?",
+"answer_value": "black",
+"cluster": "tablecloth",
+"fact": {
+"kind": "colour",
+"target": "tablecloth",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2350132.jpg"
+},
+{
+"id": "0719533",
+"image_id": "2374230",
+"question": "Which color is the fence?",
+"answer_value": "blue",
+"cluster": "fence",
+"fact": {
+"kind": "colour",
+"target": "fence",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2374230.jpg"
+},
+{
+"id": "10924262",
+"image_id": "2347451",
+"question": "What color is the bright sky?",
+"answer_value": "blue",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "bright sky",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2347451.jpg"
+},
+{
+"id": "16995564",
+"image_id": "2410057",
+"question": "What color is the sky?",
+"answer_value": "gray",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "sky",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2410057.jpg"
+},
+{
+"id": "09567735",
+"image_id": "2375016",
+"question": "What is the color of the pants?",
+"answer_value": "brown",
+"cluster": "pants",
+"fact": {
+"kind": "colour",
+"target": "pants",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2375016.jpg"
+},
+{
+"id": "03449533",
+"image_id": "2355946",
+"question": "What color is the tablecloth?",
+"answer_value": "purple",
+"cluster": "tablecloth",
+"fact": {
+"kind": "colour",
+"target": "tablecloth",
+"value": "purple"
+},
+"kind": "vl",
+"image": "gqa_img/2355946.jpg"
+},
+{
+"id": "06499306",
+"image_id": "2353773",
+"question": "What is the color of the bench?",
+"answer_value": "brown",
+"cluster": "bench",
+"fact": {
+"kind": "colour",
+"target": "bench",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2353773.jpg"
+},
+{
+"id": "02301047",
+"image_id": "2385679",
+"question": "What is the color of the table?",
+"answer_value": "white",
+"cluster": "table",
+"fact": {
+"kind": "colour",
+"target": "table",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2385679.jpg"
+},
+{
+"id": "17611545",
+"image_id": "2366313",
+"question": "What is the color of the ripe banana?",
+"answer_value": "brown",
+"cluster": "banana",
+"fact": {
+"kind": "colour",
+"target": "ripe banana",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2366313.jpg"
+},
+{
+"id": "07801118",
+"image_id": "2316815",
+"question": "What is the color of the shirt?",
+"answer_value": "gray",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2316815.jpg"
+},
+{
+"id": "161000966",
+"image_id": "2327103",
+"question": "What is the color of the trousers?",
+"answer_value": "blue",
+"cluster": "trousers",
+"fact": {
+"kind": "colour",
+"target": "trousers",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2327103.jpg"
+},
+{
+"id": "19747732",
+"image_id": "2336089",
+"question": "What color is the rug?",
+"answer_value": "brown",
+"cluster": "rug",
+"fact": {
+"kind": "colour",
+"target": "rug",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2336089.jpg"
+},
+{
+"id": "17745997",
+"image_id": "2355422",
+"question": "Which color is the costume?",
+"answer_value": "white",
+"cluster": "costume",
+"fact": {
+"kind": "colour",
+"target": "costume",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2355422.jpg"
+},
+{
+"id": "02998155",
+"image_id": "2381669",
+"question": "What color is the carpet?",
+"answer_value": "brown",
+"cluster": "carpet",
+"fact": {
+"kind": "colour",
+"target": "carpet",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2381669.jpg"
+},
+{
+"id": "01681903",
+"image_id": "2364485",
+"question": "What color is the surfboard in the middle?",
+"answer_value": "red",
+"cluster": "middle",
+"fact": {
+"kind": "colour",
+"target": "surfboard in the middle",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2364485.jpg"
+},
+{
+"id": "00872069",
+"image_id": "2360139",
+"question": "What color is the sky?",
+"answer_value": "white",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "sky",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2360139.jpg"
+},
+{
+"id": "11640841",
+"image_id": "2408486",
+"question": "What color is the grass?",
+"answer_value": "brown",
+"cluster": "grass",
+"fact": {
+"kind": "colour",
+"target": "grass",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2408486.jpg"
+},
+{
+"id": "01348818",
+"image_id": "2404348",
+"question": "What color is the floor?",
+"answer_value": "white",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "floor",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2404348.jpg"
+},
+{
+"id": "00748585",
+"image_id": "2416477",
+"question": "What color is the bench?",
+"answer_value": "purple",
+"cluster": "bench",
+"fact": {
+"kind": "colour",
+"target": "bench",
+"value": "purple"
+},
+"kind": "vl",
+"image": "gqa_img/2416477.jpg"
+},
+{
+"id": "0264599",
+"image_id": "2392894",
+"question": "What color is the clear sky?",
+"answer_value": "blue",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "clear sky",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2392894.jpg"
+},
+{
+"id": "04248522",
+"image_id": "2344452",
+"question": "What is the color of the grass?",
+"answer_value": "brown",
+"cluster": "grass",
+"fact": {
+"kind": "colour",
+"target": "grass",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2344452.jpg"
+},
+{
+"id": "09961027",
+"image_id": "2381918",
+"question": "What color is the tee shirt?",
+"answer_value": "blue",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "tee shirt",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2381918.jpg"
+},
+{
+"id": "04445874",
+"image_id": "2336297",
+"question": "What color is the can on the right side of the image?",
+"answer_value": "blue",
+"cluster": "image",
+"fact": {
+"kind": "colour",
+"target": "can on the right side of the image",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2336297.jpg"
+},
+{
+"id": "12173005",
+"image_id": "2324647",
+"question": "What color is the shirt?",
+"answer_value": "blue",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2324647.jpg"
+},
+{
+"id": "17319505",
+"image_id": "2356621",
+"question": "What color is the cap?",
+"answer_value": "gray",
+"cluster": "cap",
+"fact": {
+"kind": "colour",
+"target": "cap",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2356621.jpg"
+},
+{
+"id": "05950231",
+"image_id": "2341514",
+"question": "What color is the fence made of wire?",
+"answer_value": "black",
+"cluster": "wire",
+"fact": {
+"kind": "colour",
+"target": "fence made of wire",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2341514.jpg"
+},
+{
+"id": "03581086",
+"image_id": "2366786",
+"question": "What is the color of the floor?",
+"answer_value": "brown",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "floor",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2366786.jpg"
+},
+{
+"id": "0029252",
+"image_id": "2352044",
+"question": "What color is the tennis racket?",
+"answer_value": "yellow",
+"cluster": "racket",
+"fact": {
+"kind": "colour",
+"target": "tennis racket",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2352044.jpg"
+},
+{
+"id": "03924065",
+"image_id": "2327651",
+"question": "The brick fireplace has what color?",
+"answer_value": "red",
+"cluster": "fireplace",
+"fact": {
+"kind": "colour",
+"target": "brick fireplace",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2327651.jpg"
+},
+{
+"id": "11579074",
+"image_id": "2371210",
+"question": "What is the color of the stars?",
+"answer_value": "gray",
+"cluster": "stars",
+"fact": {
+"kind": "colour",
+"target": "stars",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2371210.jpg"
+},
+{
+"id": "12470491",
+"image_id": "2357937",
+"question": "What is the color of the shorts?",
+"answer_value": "blue",
+"cluster": "shorts",
+"fact": {
+"kind": "colour",
+"target": "shorts",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2357937.jpg"
+},
+{
+"id": "13408036",
+"image_id": "2410036",
+"question": "What color is the frosting?",
+"answer_value": "pink",
+"cluster": "frosting",
+"fact": {
+"kind": "colour",
+"target": "frosting",
+"value": "pink"
+},
+"kind": "vl",
+"image": "gqa_img/2410036.jpg"
+},
+{
+"id": "11850022",
+"image_id": "2415164",
+"question": "The helmet has what color?",
+"answer_value": "white",
+"cluster": "helmet",
+"fact": {
+"kind": "colour",
+"target": "helmet",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2415164.jpg"
+},
+{
+"id": "15155628",
+"image_id": "2412509",
+"question": "What color is the train?",
+"answer_value": "gray",
+"cluster": "train",
+"fact": {
+"kind": "colour",
+"target": "train",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2412509.jpg"
+},
+{
+"id": "17963377",
+"image_id": "713710",
+"question": "What color is the boot?",
+"answer_value": "gold",
+"cluster": "boot",
+"fact": {
+"kind": "colour",
+"target": "boot",
+"value": "gold"
+},
+"kind": "vl",
+"image": "gqa_img/713710.jpg"
+},
+{
+"id": "11184013",
+"image_id": "2365048",
+"question": "The sweatshirt has what color?",
+"answer_value": "white",
+"cluster": "sweatshirt",
+"fact": {
+"kind": "colour",
+"target": "sweatshirt",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2365048.jpg"
+},
+{
+"id": "04307518",
+"image_id": "2389030",
+"question": "What is the color of the pen?",
+"answer_value": "black",
+"cluster": "pen",
+"fact": {
+"kind": "colour",
+"target": "pen",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2389030.jpg"
+},
+{
+"id": "15673668",
+"image_id": "4941",
+"question": "What color is the snow?",
+"answer_value": "blue",
+"cluster": "snow",
+"fact": {
+"kind": "colour",
+"target": "snow",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/4941.jpg"
+},
+{
+"id": "08497212",
+"image_id": "2363882",
+"question": "The garbage bin in the top has what color?",
+"answer_value": "black",
+"cluster": "top",
+"fact": {
+"kind": "colour",
+"target": "garbage bin in the top",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2363882.jpg"
+},
+{
+"id": "15115343",
+"image_id": "2322997",
+"question": "What is the color of the fence in the bottom of the photo?",
+"answer_value": "red",
+"cluster": "photo",
+"fact": {
+"kind": "colour",
+"target": "fence in the bottom of the photo",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2322997.jpg"
+},
+{
+"id": "11926248",
+"image_id": "2339513",
+"question": "Which color is the jacket?",
+"answer_value": "black",
+"cluster": "jacket",
+"fact": {
+"kind": "colour",
+"target": "jacket",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2339513.jpg"
+},
+{
+"id": "13683523",
+"image_id": "2332762",
+"question": "What color is the glove?",
+"answer_value": "gray",
+"cluster": "glove",
+"fact": {
+"kind": "colour",
+"target": "glove",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2332762.jpg"
+},
+{
+"id": "11740605",
+"image_id": "2354320",
+"question": "What is the color of the drapes?",
+"answer_value": "blue",
+"cluster": "drapes",
+"fact": {
+"kind": "colour",
+"target": "drapes",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2354320.jpg"
+},
+{
+"id": "16226606",
+"image_id": "3036",
+"question": "What color is the clear sky?",
+"answer_value": "white",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "clear sky",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/3036.jpg"
+},
+{
+"id": "13515757",
+"image_id": "2397986",
+"question": "Which color is the vehicle?",
+"answer_value": "white",
+"cluster": "vehicle",
+"fact": {
+"kind": "colour",
+"target": "vehicle",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2397986.jpg"
+},
+{
+"id": "14819578",
+"image_id": "2354024",
+"question": "What color is the shirt?",
+"answer_value": "gray",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2354024.jpg"
+},
+{
+"id": "19354271",
+"image_id": "2381171",
+"question": "What color is the water?",
+"answer_value": "white",
+"cluster": "water",
+"fact": {
+"kind": "colour",
+"target": "water",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2381171.jpg"
+},
+{
+"id": "14812550",
+"image_id": "2378644",
+"question": "What is the color of the vehicle?",
+"answer_value": "red",
+"cluster": "vehicle",
+"fact": {
+"kind": "colour",
+"target": "vehicle",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2378644.jpg"
+},
+{
+"id": "17693813",
+"image_id": "2383369",
+"question": "What color is the floor?",
+"answer_value": "red",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "floor",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2383369.jpg"
+},
+{
+"id": "09909541",
+"image_id": "2343333",
+"question": "What is the color of the tongs made of stainless steel?",
+"answer_value": "gray",
+"cluster": "steel",
+"fact": {
+"kind": "colour",
+"target": "tongs made of stainless steel",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2343333.jpg"
+},
+{
+"id": "02110969",
+"image_id": "2402231",
+"question": "What is the color of the water?",
+"answer_value": "blue",
+"cluster": "water",
+"fact": {
+"kind": "colour",
+"target": "water",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2402231.jpg"
+},
+{
+"id": "00896921",
+"image_id": "2389595",
+"question": "Which color is the door?",
+"answer_value": "black",
+"cluster": "door",
+"fact": {
+"kind": "colour",
+"target": "door",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2389595.jpg"
+},
+{
+"id": "01662832",
+"image_id": "2352363",
+"question": "What color is the floor?",
+"answer_value": "green",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "floor",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2352363.jpg"
+},
+{
+"id": "07494428",
+"image_id": "2410167",
+"question": "What color is the scarf?",
+"answer_value": "red",
+"cluster": "scarf",
+"fact": {
+"kind": "colour",
+"target": "scarf",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2410167.jpg"
+},
+{
+"id": "08456038",
+"image_id": "2405497",
+"question": "Which color is the elephant that is not small?",
+"answer_value": "gray",
+"cluster": "small",
+"fact": {
+"kind": "colour",
+"target": "elephant that is not small",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2405497.jpg"
+},
+{
+"id": "03169777",
+"image_id": "2416041",
+"question": "What color is the bag in the bottom of the picture?",
+"answer_value": "pink",
+"cluster": "picture",
+"fact": {
+"kind": "colour",
+"target": "bag in the bottom of the picture",
+"value": "pink"
+},
+"kind": "vl",
+"image": "gqa_img/2416041.jpg"
+},
+{
+"id": "04319929",
+"image_id": "2412218",
+"question": "What is the color of the clear sky?",
+"answer_value": "blue",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "clear sky",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2412218.jpg"
+},
+{
+"id": "00751486",
+"image_id": "1159527",
+"question": "Which color is the ground?",
+"answer_value": "gray",
+"cluster": "ground",
+"fact": {
+"kind": "colour",
+"target": "ground",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/1159527.jpg"
+},
+{
+"id": "03655970",
+"image_id": "2358039",
+"question": "What color is the shirt?",
+"answer_value": "blue",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2358039.jpg"
+},
+{
+"id": "09987361",
+"image_id": "2415966",
+"question": "What color is the shirt?",
+"answer_value": "blue",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2415966.jpg"
+},
+{
+"id": "18459890",
+"image_id": "2405599",
+"question": "Which color is the table made of cloth?",
+"answer_value": "gray",
+"cluster": "cloth",
+"fact": {
+"kind": "colour",
+"target": "table made of cloth",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2405599.jpg"
+},
+{
+"id": "19981483",
+"image_id": "2400345",
+"question": "What color is the earring?",
+"answer_value": "yellow",
+"cluster": "earring",
+"fact": {
+"kind": "colour",
+"target": "earring",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2400345.jpg"
+},
+{
+"id": "04767520",
+"image_id": "2342174",
+"question": "Which color is the plate?",
+"answer_value": "silver",
+"cluster": "plate",
+"fact": {
+"kind": "colour",
+"target": "plate",
+"value": "silver"
+},
+"kind": "vl",
+"image": "gqa_img/2342174.jpg"
+},
+{
+"id": "04638781",
+"image_id": "2396702",
+"question": "What color is the mobile phone on the right of the image?",
+"answer_value": "black",
+"cluster": "image",
+"fact": {
+"kind": "colour",
+"target": "mobile phone on the right of the image",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2396702.jpg"
+},
+{
+"id": "11511070",
+"image_id": "2411976",
+"question": "What color is the vase that is in the top?",
+"answer_value": "white",
+"cluster": "top",
+"fact": {
+"kind": "colour",
+"target": "vase that is in the top",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2411976.jpg"
+},
+{
+"id": "10177467",
+"image_id": "2403082",
+"question": "Which color is the door?",
+"answer_value": "brown",
+"cluster": "door",
+"fact": {
+"kind": "colour",
+"target": "door",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2403082.jpg"
+},
+{
+"id": "18215720",
+"image_id": "285950",
+"question": "What is the color of the box in the bottom of the picture?",
+"answer_value": "blue",
+"cluster": "picture",
+"fact": {
+"kind": "colour",
+"target": "box in the bottom of the picture",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/285950.jpg"
+},
+{
+"id": "19971391",
+"image_id": "2331818",
+"question": "What color is the chair?",
+"answer_value": "brown",
+"cluster": "chair",
+"fact": {
+"kind": "colour",
+"target": "chair",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2331818.jpg"
+},
+{
+"id": "18681019",
+"image_id": "2377645",
+"question": "What color is the bracelet?",
+"answer_value": "gold",
+"cluster": "bracelet",
+"fact": {
+"kind": "colour",
+"target": "bracelet",
+"value": "gold"
+},
+"kind": "vl",
+"image": "gqa_img/2377645.jpg"
+},
+{
+"id": "03697331",
+"image_id": "2380467",
+"question": "What is the color of the house?",
+"answer_value": "white",
+"cluster": "house",
+"fact": {
+"kind": "colour",
+"target": "house",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2380467.jpg"
+},
+{
+"id": "12522437",
+"image_id": "2407059",
+"question": "What is the color of the glove?",
+"answer_value": "red",
+"cluster": "glove",
+"fact": {
+"kind": "colour",
+"target": "glove",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2407059.jpg"
+},
+{
+"id": "10535172",
+"image_id": "2351253",
+"question": "The shirt has what color?",
+"answer_value": "black",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2351253.jpg"
+},
+{
+"id": "05167015",
+"image_id": "2344557",
+"question": "What color is the helmet?",
+"answer_value": "black",
+"cluster": "helmet",
+"fact": {
+"kind": "colour",
+"target": "helmet",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2344557.jpg"
+},
+{
+"id": "02705349",
+"image_id": "2330911",
+"question": "What is the color of the shoes?",
+"answer_value": "black",
+"cluster": "shoes",
+"fact": {
+"kind": "colour",
+"target": "shoes",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2330911.jpg"
+},
+{
+"id": "16594493",
+"image_id": "2412749",
+"question": "What is the color of the scarf?",
+"answer_value": "blue",
+"cluster": "scarf",
+"fact": {
+"kind": "colour",
+"target": "scarf",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2412749.jpg"
+},
+{
+"id": "04181743",
+"image_id": "2388497",
+"question": "What color is the counter?",
+"answer_value": "gray",
+"cluster": "counter",
+"fact": {
+"kind": "colour",
+"target": "counter",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2388497.jpg"
+},
+{
+"id": "03232211",
+"image_id": "2398869",
+"question": "What color is the shirt?",
+"answer_value": "white",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2398869.jpg"
+},
+{
+"id": "17187540",
+"image_id": "2401309",
+"question": "What color is the open umbrella?",
+"answer_value": "brown",
+"cluster": "umbrella",
+"fact": {
+"kind": "colour",
+"target": "open umbrella",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2401309.jpg"
+},
+{
+"id": "1695037",
+"image_id": "2360372",
+"question": "Which color is the shirt?",
+"answer_value": "red",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2360372.jpg"
+},
+{
+"id": "05560039",
+"image_id": "2320268",
+"question": "The toothbrush on the right has what color?",
+"answer_value": "white",
+"cluster": "right",
+"fact": {
+"kind": "colour",
+"target": "toothbrush on the right",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2320268.jpg"
+},
+{
+"id": "10623617",
+"image_id": "2371577",
+"question": "What color is the curtain that is not closed?",
+"answer_value": "red",
+"cluster": "closed",
+"fact": {
+"kind": "colour",
+"target": "curtain that is not closed",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2371577.jpg"
+},
+{
+"id": "06131581",
+"image_id": "2411626",
+"question": "What is the color of the nose?",
+"answer_value": "gray",
+"cluster": "nose",
+"fact": {
+"kind": "colour",
+"target": "nose",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2411626.jpg"
+},
+{
+"id": "01831888",
+"image_id": "2401188",
+"question": "Which color is the grass?",
+"answer_value": "green",
+"cluster": "grass",
+"fact": {
+"kind": "colour",
+"target": "grass",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2401188.jpg"
+},
+{
+"id": "13571382",
+"image_id": "2330234",
+"question": "Which color is the cloudy sky?",
+"answer_value": "white",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "cloudy sky",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2330234.jpg"
+},
+{
+"id": "10114022",
+"image_id": "693",
+"question": "What color is the grass?",
+"answer_value": "brown",
+"cluster": "grass",
+"fact": {
+"kind": "colour",
+"target": "grass",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/693.jpg"
+},
+{
+"id": "161074549",
+"image_id": "2320015",
+"question": "Which color is the bracelet?",
+"answer_value": "blue",
+"cluster": "bracelet",
+"fact": {
+"kind": "colour",
+"target": "bracelet",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2320015.jpg"
+},
+{
+"id": "00844138",
+"image_id": "2340771",
+"question": "What color is the bicycle?",
+"answer_value": "black",
+"cluster": "bicycle",
+"fact": {
+"kind": "colour",
+"target": "bicycle",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2340771.jpg"
+},
+{
+"id": "0279733",
+"image_id": "2375550",
+"question": "What is the color of the bag in the bottom of the picture?",
+"answer_value": "orange",
+"cluster": "picture",
+"fact": {
+"kind": "colour",
+"target": "bag in the bottom of the picture",
+"value": "orange"
+},
+"kind": "vl",
+"image": "gqa_img/2375550.jpg"
+},
+{
+"id": "05270270",
+"image_id": "2403657",
+"question": "What color is the statue?",
+"answer_value": "brown",
+"cluster": "statue",
+"fact": {
+"kind": "colour",
+"target": "statue",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2403657.jpg"
+},
+{
+"id": "02460816",
+"image_id": "2369042",
+"question": "What color is the round plate?",
+"answer_value": "blue",
+"cluster": "plate",
+"fact": {
+"kind": "colour",
+"target": "round plate",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2369042.jpg"
+},
+{
+"id": "1182983",
+"image_id": "2396763",
+"question": "What is the color of the bananas in the middle?",
+"answer_value": "green",
+"cluster": "middle",
+"fact": {
+"kind": "colour",
+"target": "bananas in the middle",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2396763.jpg"
+},
+{
+"id": "03636326",
+"image_id": "2406706",
+"question": "What is the color of the clock?",
+"answer_value": "black",
+"cluster": "clock",
+"fact": {
+"kind": "colour",
+"target": "clock",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2406706.jpg"
+},
+{
+"id": "16960416",
+"image_id": "2329494",
+"question": "Which color is the toilet on the right?",
+"answer_value": "black",
+"cluster": "right",
+"fact": {
+"kind": "colour",
+"target": "toilet on the right",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2329494.jpg"
+},
+{
+"id": "04120640",
+"image_id": "2401128",
+"question": "The sail has what color?",
+"answer_value": "pink",
+"cluster": "sail",
+"fact": {
+"kind": "colour",
+"target": "sail",
+"value": "pink"
+},
+"kind": "vl",
+"image": "gqa_img/2401128.jpg"
+},
+{
+"id": "03838754",
+"image_id": "2338487",
+"question": "What color is the bus?",
+"answer_value": "green",
+"cluster": "bus",
+"fact": {
+"kind": "colour",
+"target": "bus",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2338487.jpg"
+},
+{
+"id": "11733433",
+"image_id": "2371588",
+"question": "Which color is the outfit?",
+"answer_value": "orange",
+"cluster": "outfit",
+"fact": {
+"kind": "colour",
+"target": "outfit",
+"value": "orange"
+},
+"kind": "vl",
+"image": "gqa_img/2371588.jpg"
+},
+{
+"id": "00171152",
+"image_id": "4045",
+"question": "The basket has what color?",
+"answer_value": "white",
+"cluster": "basket",
+"fact": {
+"kind": "colour",
+"target": "basket",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/4045.jpg"
+},
+{
+"id": "12170789",
+"image_id": "2408361",
+"question": "What is the color of the shirt?",
+"answer_value": "green",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2408361.jpg"
+},
+{
+"id": "16851986",
+"image_id": "2381201",
+"question": "Which color is the license plate?",
+"answer_value": "blue",
+"cluster": "plate",
+"fact": {
+"kind": "colour",
+"target": "license plate",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2381201.jpg"
+},
+{
+"id": "0767237",
+"image_id": "497946",
+"question": "Which color is the statue on the right?",
+"answer_value": "green",
+"cluster": "right",
+"fact": {
+"kind": "colour",
+"target": "statue on the right",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/497946.jpg"
+},
+{
+"id": "10575992",
+"image_id": "2400236",
+"question": "What is the color of the pillow?",
+"answer_value": "brown",
+"cluster": "pillow",
+"fact": {
+"kind": "colour",
+"target": "pillow",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2400236.jpg"
+},
+{
+"id": "05707483",
+"image_id": "2360248",
+"question": "What color is the floor?",
+"answer_value": "white",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "floor",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2360248.jpg"
+},
+{
+"id": "11476771",
+"image_id": "2381710",
+"question": "What color is the fan?",
+"answer_value": "brown",
+"cluster": "fan",
+"fact": {
+"kind": "colour",
+"target": "fan",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2381710.jpg"
+},
+{
+"id": "00224411",
+"image_id": "2360992",
+"question": "What color is the shirt?",
+"answer_value": "black",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2360992.jpg"
+},
+{
+"id": "06169063",
+"image_id": "2351575",
+"question": "What is the color of the tray in the bottom of the picture?",
+"answer_value": "red",
+"cluster": "picture",
+"fact": {
+"kind": "colour",
+"target": "tray in the bottom of the picture",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2351575.jpg"
+},
+{
+"id": "13559555",
+"image_id": "2381403",
+"question": "Which color is the surfboard?",
+"answer_value": "blue",
+"cluster": "surfboard",
+"fact": {
+"kind": "colour",
+"target": "surfboard",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2381403.jpg"
+},
+{
+"id": "13356011",
+"image_id": "2327955",
+"question": "Which color is the table?",
+"answer_value": "red",
+"cluster": "table",
+"fact": {
+"kind": "colour",
+"target": "table",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2327955.jpg"
+},
+{
+"id": "17265190",
+"image_id": "2374485",
+"question": "What is the color of the water?",
+"answer_value": "gray",
+"cluster": "water",
+"fact": {
+"kind": "colour",
+"target": "water",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2374485.jpg"
+},
+{
+"id": "08490216",
+"image_id": "2407997",
+"question": "Which color is the steel bench?",
+"answer_value": "black",
+"cluster": "bench",
+"fact": {
+"kind": "colour",
+"target": "steel bench",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2407997.jpg"
+},
+{
+"id": "19636198",
+"image_id": "2333344",
+"question": "Which color is the shirt?",
+"answer_value": "white",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2333344.jpg"
+},
+{
+"id": "13725644",
+"image_id": "2375640",
+"question": "What color is the tail?",
+"answer_value": "orange",
+"cluster": "tail",
+"fact": {
+"kind": "colour",
+"target": "tail",
+"value": "orange"
+},
+"kind": "vl",
+"image": "gqa_img/2375640.jpg"
+},
+{
+"id": "17268821",
+"image_id": "2349629",
+"question": "Which color is the glass?",
+"answer_value": "black",
+"cluster": "glass",
+"fact": {
+"kind": "colour",
+"target": "glass",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2349629.jpg"
+},
+{
+"id": "14472715",
+"image_id": "2335530",
+"question": "Which color is the tshirt?",
+"answer_value": "red",
+"cluster": "tshirt",
+"fact": {
+"kind": "colour",
+"target": "tshirt",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2335530.jpg"
+},
+{
+"id": "1383580",
+"image_id": "713192",
+"question": "What is the color of the electric toothbrush?",
+"answer_value": "blue",
+"cluster": "toothbrush",
+"fact": {
+"kind": "colour",
+"target": "electric toothbrush",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/713192.jpg"
+},
+{
+"id": "01684636",
+"image_id": "2334902",
+"question": "What color is the field?",
+"answer_value": "green",
+"cluster": "field",
+"fact": {
+"kind": "colour",
+"target": "field",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2334902.jpg"
+},
+{
+"id": "16463288",
+"image_id": "2342549",
+"question": "What color is the sky?",
+"answer_value": "blue",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "sky",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2342549.jpg"
+},
+{
+"id": "16766432",
+"image_id": "2353571",
+"question": "What color is the book?",
+"answer_value": "blue",
+"cluster": "book",
+"fact": {
+"kind": "colour",
+"target": "book",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2353571.jpg"
+},
+{
+"id": "09757929",
+"image_id": "2382573",
+"question": "What is the color of the shirt?",
+"answer_value": "red",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2382573.jpg"
+},
+{
+"id": "08281045",
+"image_id": "2317594",
+"question": "Which color is the sleeveless shirt?",
+"answer_value": "blue",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "sleeveless shirt",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2317594.jpg"
+},
+{
+"id": "19666411",
+"image_id": "2393748",
+"question": "What color is the jersey?",
+"answer_value": "black",
+"cluster": "jersey",
+"fact": {
+"kind": "colour",
+"target": "jersey",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2393748.jpg"
+},
+{
+"id": "07571928",
+"image_id": "2342099",
+"question": "What is the color of the glove?",
+"answer_value": "white",
+"cluster": "glove",
+"fact": {
+"kind": "colour",
+"target": "glove",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2342099.jpg"
+},
+{
+"id": "19655607",
+"image_id": "2344650",
+"question": "Which color is the mane?",
+"answer_value": "black",
+"cluster": "mane",
+"fact": {
+"kind": "colour",
+"target": "mane",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2344650.jpg"
+},
+{
+"id": "01345653",
+"image_id": "2410125",
+"question": "What color is the uniform?",
+"answer_value": "blue",
+"cluster": "uniform",
+"fact": {
+"kind": "colour",
+"target": "uniform",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2410125.jpg"
+},
+{
+"id": "00885092",
+"image_id": "2358389",
+"question": "Which color is the logo?",
+"answer_value": "gray",
+"cluster": "logo",
+"fact": {
+"kind": "colour",
+"target": "logo",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2358389.jpg"
+},
+{
+"id": "16183921",
+"image_id": "2356107",
+"question": "Which color is the skirt?",
+"answer_value": "red",
+"cluster": "skirt",
+"fact": {
+"kind": "colour",
+"target": "skirt",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2356107.jpg"
+},
+{
+"id": "10818449",
+"image_id": "2374292",
+"question": "What is the color of the pants?",
+"answer_value": "gray",
+"cluster": "pants",
+"fact": {
+"kind": "colour",
+"target": "pants",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2374292.jpg"
+},
+{
+"id": "05778822",
+"image_id": "2327407",
+"question": "What is the color of the chair?",
+"answer_value": "black",
+"cluster": "chair",
+"fact": {
+"kind": "colour",
+"target": "chair",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2327407.jpg"
+},
+{
+"id": "07714351",
+"image_id": "1781",
+"question": "Which color is the shirt?",
+"answer_value": "pink",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "pink"
+},
+"kind": "vl",
+"image": "gqa_img/1781.jpg"
+},
+{
+"id": "15808305",
+"image_id": "2324227",
+"question": "What is the color of the shirt?",
+"answer_value": "blue",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2324227.jpg"
+},
+{
+"id": "01433110",
+"image_id": "2390844",
+"question": "What is the color of the counter top?",
+"answer_value": "green",
+"cluster": "top",
+"fact": {
+"kind": "colour",
+"target": "counter top",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2390844.jpg"
+},
+{
+"id": "03655224",
+"image_id": "2375384",
+"question": "What is the color of the sky?",
+"answer_value": "blue",
+"cluster": "sky",
+"fact": {
+"kind": "colour",
+"target": "sky",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2375384.jpg"
+},
+{
+"id": "01794067",
+"image_id": "150503",
+"question": "What color is the coat?",
+"answer_value": "black",
+"cluster": "coat",
+"fact": {
+"kind": "colour",
+"target": "coat",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/150503.jpg"
+},
+{
+"id": "00398300",
+"image_id": "2374807",
+"question": "What is the color of the necktie?",
+"answer_value": "black",
+"cluster": "necktie",
+"fact": {
+"kind": "colour",
+"target": "necktie",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2374807.jpg"
+},
+{
+"id": "11415347",
+"image_id": "2415505",
+"question": "Which color is the striped tail?",
+"answer_value": "silver",
+"cluster": "tail",
+"fact": {
+"kind": "colour",
+"target": "striped tail",
+"value": "silver"
+},
+"kind": "vl",
+"image": "gqa_img/2415505.jpg"
+},
+{
+"id": "05831089",
+"image_id": "2362500",
+"question": "What is the color of the large cows?",
+"answer_value": "black",
+"cluster": "cows",
+"fact": {
+"kind": "colour",
+"target": "large cows",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2362500.jpg"
+},
+{
+"id": "03612146",
+"image_id": "2316139",
+"question": "What is the color of the crate?",
+"answer_value": "brown",
+"cluster": "crate",
+"fact": {
+"kind": "colour",
+"target": "crate",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2316139.jpg"
+},
+{
+"id": "03901930",
+"image_id": "2325724",
+"question": "The shirt is what color?",
+"answer_value": "black",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2325724.jpg"
+},
+{
+"id": "13822305",
+"image_id": "2401314",
+"question": "What is the color of the water?",
+"answer_value": "blue",
+"cluster": "water",
+"fact": {
+"kind": "colour",
+"target": "water",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2401314.jpg"
+},
+{
+"id": "03812425",
+"image_id": "2319634",
+"question": "Which color is the shirt?",
+"answer_value": "tan",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "tan"
+},
+"kind": "vl",
+"image": "gqa_img/2319634.jpg"
+},
+{
+"id": "031004060",
+"image_id": "2381482",
+"question": "The shirt has what color?",
+"answer_value": "blue",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2381482.jpg"
+},
+{
+"id": "0024890",
+"image_id": "2321988",
+"question": "What is the color of the bedspread?",
+"answer_value": "orange",
+"cluster": "bedspread",
+"fact": {
+"kind": "colour",
+"target": "bedspread",
+"value": "orange"
+},
+"kind": "vl",
+"image": "gqa_img/2321988.jpg"
+},
+{
+"id": "05565093",
+"image_id": "2379398",
+"question": "What color is the license plate that is not wide?",
+"answer_value": "blue",
+"cluster": "wide",
+"fact": {
+"kind": "colour",
+"target": "license plate that is not wide",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2379398.jpg"
+},
+{
+"id": "04573767",
+"image_id": "1084",
+"question": "What color is the flag?",
+"answer_value": "yellow",
+"cluster": "flag",
+"fact": {
+"kind": "colour",
+"target": "flag",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/1084.jpg"
+},
+{
+"id": "08897956",
+"image_id": "2401211",
+"question": "What is the color of the shoes?",
+"answer_value": "blue",
+"cluster": "shoes",
+"fact": {
+"kind": "colour",
+"target": "shoes",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2401211.jpg"
+},
+{
+"id": "0028410",
+"image_id": "2321431",
+"question": "What color is the cup?",
+"answer_value": "yellow",
+"cluster": "cup",
+"fact": {
+"kind": "colour",
+"target": "cup",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2321431.jpg"
+},
+{
+"id": "14964652",
+"image_id": "2403209",
+"question": "What is the color of the fruit on the left?",
+"answer_value": "purple",
+"cluster": "left",
+"fact": {
+"kind": "colour",
+"target": "fruit on the left",
+"value": "purple"
+},
+"kind": "vl",
+"image": "gqa_img/2403209.jpg"
+},
+{
+"id": "1498398",
+"image_id": "2399211",
+"question": "What color is the logo?",
+"answer_value": "blue",
+"cluster": "logo",
+"fact": {
+"kind": "colour",
+"target": "logo",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2399211.jpg"
+},
+{
+"id": "13811481",
+"image_id": "2317453",
+"question": "Which color is the beard?",
+"answer_value": "brown",
+"cluster": "beard",
+"fact": {
+"kind": "colour",
+"target": "beard",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2317453.jpg"
+},
+{
+"id": "14471967",
+"image_id": "4728",
+"question": "What is the color of the house?",
+"answer_value": "white",
+"cluster": "house",
+"fact": {
+"kind": "colour",
+"target": "house",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/4728.jpg"
+},
+{
+"id": "11799374",
+"image_id": "2379939",
+"question": "What color is the graffiti?",
+"answer_value": "white",
+"cluster": "graffiti",
+"fact": {
+"kind": "colour",
+"target": "graffiti",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2379939.jpg"
+},
+{
+"id": "08346835",
+"image_id": "2411777",
+"question": "What is the color of the trunks?",
+"answer_value": "gray",
+"cluster": "trunks",
+"fact": {
+"kind": "colour",
+"target": "trunks",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2411777.jpg"
+},
+{
+"id": "15527264",
+"image_id": "2334703",
+"question": "The jacket has what color?",
+"answer_value": "black",
+"cluster": "jacket",
+"fact": {
+"kind": "colour",
+"target": "jacket",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2334703.jpg"
+},
+{
+"id": "11367258",
+"image_id": "2406333",
+"question": "Which color is the suit?",
+"answer_value": "gray",
+"cluster": "suit",
+"fact": {
+"kind": "colour",
+"target": "suit",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2406333.jpg"
+},
+{
+"id": "06317030",
+"image_id": "2371625",
+"question": "Which color is the bucket?",
+"answer_value": "white",
+"cluster": "bucket",
+"fact": {
+"kind": "colour",
+"target": "bucket",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2371625.jpg"
+},
+{
+"id": "16127984",
+"image_id": "2380058",
+"question": "What color is the jacket?",
+"answer_value": "blue",
+"cluster": "jacket",
+"fact": {
+"kind": "colour",
+"target": "jacket",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2380058.jpg"
+},
+{
+"id": "06134514",
+"image_id": "2327762",
+"question": "What color is the shirt?",
+"answer_value": "white",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2327762.jpg"
+},
+{
+"id": "08205071",
+"image_id": "2403661",
+"question": "Which color is the grass?",
+"answer_value": "green",
+"cluster": "grass",
+"fact": {
+"kind": "colour",
+"target": "grass",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2403661.jpg"
+},
+{
+"id": "09220182",
+"image_id": "2407548",
+"question": "What is the color of the train car that is in the middle of the picture?",
+"answer_value": "silver",
+"cluster": "picture",
+"fact": {
+"kind": "colour",
+"target": "train car that is in the middle of the picture",
+"value": "silver"
+},
+"kind": "vl",
+"image": "gqa_img/2407548.jpg"
+},
+{
+"id": "18546530",
+"image_id": "2322010",
+"question": "The hat is what color?",
+"answer_value": "green",
+"cluster": "hat",
+"fact": {
+"kind": "colour",
+"target": "hat",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2322010.jpg"
+},
+{
+"id": "11223034",
+"image_id": "2324720",
+"question": "What color is the door?",
+"answer_value": "white",
+"cluster": "door",
+"fact": {
+"kind": "colour",
+"target": "door",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2324720.jpg"
+},
+{
+"id": "01913306",
+"image_id": "2361737",
+"question": "What color is the bowl?",
+"answer_value": "green",
+"cluster": "bowl",
+"fact": {
+"kind": "colour",
+"target": "bowl",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2361737.jpg"
+},
+{
+"id": "04820712",
+"image_id": "2414568",
+"question": "What is the color of the pants?",
+"answer_value": "blue",
+"cluster": "pants",
+"fact": {
+"kind": "colour",
+"target": "pants",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2414568.jpg"
+},
+{
+"id": "09975487",
+"image_id": "2404588",
+"question": "What color is the curtain?",
+"answer_value": "white",
+"cluster": "curtain",
+"fact": {
+"kind": "colour",
+"target": "curtain",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2404588.jpg"
+},
+{
+"id": "08894847",
+"image_id": "2396329",
+"question": "What color is the belt?",
+"answer_value": "red",
+"cluster": "belt",
+"fact": {
+"kind": "colour",
+"target": "belt",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2396329.jpg"
+},
+{
+"id": "04658568",
+"image_id": "2355990",
+"question": "What color is the pillow?",
+"answer_value": "green",
+"cluster": "pillow",
+"fact": {
+"kind": "colour",
+"target": "pillow",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2355990.jpg"
+},
+{
+"id": "16235417",
+"image_id": "713021",
+"question": "What color is the license plate?",
+"answer_value": "yellow",
+"cluster": "plate",
+"fact": {
+"kind": "colour",
+"target": "license plate",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/713021.jpg"
+},
+{
+"id": "1046996",
+"image_id": "2356600",
+"question": "What is the color of the bench?",
+"answer_value": "brown",
+"cluster": "bench",
+"fact": {
+"kind": "colour",
+"target": "bench",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2356600.jpg"
+},
+{
+"id": "00558472",
+"image_id": "2350616",
+"question": "What color is the grass?",
+"answer_value": "brown",
+"cluster": "grass",
+"fact": {
+"kind": "colour",
+"target": "grass",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2350616.jpg"
+},
+{
+"id": "04943281",
+"image_id": "2370897",
+"question": "What color is the logo?",
+"answer_value": "yellow",
+"cluster": "logo",
+"fact": {
+"kind": "colour",
+"target": "logo",
+"value": "yellow"
+},
+"kind": "vl",
+"image": "gqa_img/2370897.jpg"
+},
+{
+"id": "12125033",
+"image_id": "2371465",
+"question": "What is the color of the shorts?",
+"answer_value": "black",
+"cluster": "shorts",
+"fact": {
+"kind": "colour",
+"target": "shorts",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2371465.jpg"
+},
+{
+"id": "14957500",
+"image_id": "2322343",
+"question": "What is the color of the street?",
+"answer_value": "brown",
+"cluster": "street",
+"fact": {
+"kind": "colour",
+"target": "street",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2322343.jpg"
+},
+{
+"id": "09173473",
+"image_id": "2387545",
+"question": "What is the color of the small elephants?",
+"answer_value": "gray",
+"cluster": "elephants",
+"fact": {
+"kind": "colour",
+"target": "small elephants",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2387545.jpg"
+},
+{
+"id": "13221890",
+"image_id": "2389389",
+"question": "What is the color of the lid?",
+"answer_value": "blue",
+"cluster": "lid",
+"fact": {
+"kind": "colour",
+"target": "lid",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2389389.jpg"
+},
+{
+"id": "05369271",
+"image_id": "2372188",
+"question": "Which color is the water?",
+"answer_value": "blue",
+"cluster": "water",
+"fact": {
+"kind": "colour",
+"target": "water",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2372188.jpg"
+},
+{
+"id": "19560429",
+"image_id": "2321858",
+"question": "What color is the floor?",
+"answer_value": "blue",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "floor",
+"value": "blue"
+},
+"kind": "vl",
+"image": "gqa_img/2321858.jpg"
+},
+{
+"id": "12955415",
+"image_id": "2408908",
+"question": "What color is the harbor?",
+"answer_value": "gray",
+"cluster": "harbor",
+"fact": {
+"kind": "colour",
+"target": "harbor",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2408908.jpg"
+},
+{
+"id": "09717620",
+"image_id": "2393156",
+"question": "Which color is the napkin?",
+"answer_value": "black",
+"cluster": "napkin",
+"fact": {
+"kind": "colour",
+"target": "napkin",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2393156.jpg"
+},
+{
+"id": "14406403",
+"image_id": "2396066",
+"question": "The logo has what color?",
+"answer_value": "red",
+"cluster": "logo",
+"fact": {
+"kind": "colour",
+"target": "logo",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2396066.jpg"
+},
+{
+"id": "05815242",
+"image_id": "2415918",
+"question": "What color is the shirt?",
+"answer_value": "green",
+"cluster": "shirt",
+"fact": {
+"kind": "colour",
+"target": "shirt",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2415918.jpg"
+},
+{
+"id": "02458055",
+"image_id": "2402343",
+"question": "What color is the lid?",
+"answer_value": "green",
+"cluster": "lid",
+"fact": {
+"kind": "colour",
+"target": "lid",
+"value": "green"
+},
+"kind": "vl",
+"image": "gqa_img/2402343.jpg"
+},
+{
+"id": "101021915",
+"image_id": "2336946",
+"question": "What is the color of the jacket?",
+"answer_value": "white",
+"cluster": "jacket",
+"fact": {
+"kind": "colour",
+"target": "jacket",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2336946.jpg"
+},
+{
+"id": "04283370",
+"image_id": "2361459",
+"question": "What color is the napkin made of paper?",
+"answer_value": "red",
+"cluster": "paper",
+"fact": {
+"kind": "colour",
+"target": "napkin made of paper",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2361459.jpg"
+},
+{
+"id": "09505852",
+"image_id": "2373344",
+"question": "Which color is the coat?",
+"answer_value": "red",
+"cluster": "coat",
+"fact": {
+"kind": "colour",
+"target": "coat",
+"value": "red"
+},
+"kind": "vl",
+"image": "gqa_img/2373344.jpg"
+},
+{
+"id": "13237284",
+"image_id": "2396090",
+"question": "What color is the sink?",
+"answer_value": "white",
+"cluster": "sink",
+"fact": {
+"kind": "colour",
+"target": "sink",
+"value": "white"
+},
+"kind": "vl",
+"image": "gqa_img/2396090.jpg"
+},
+{
+"id": "15199624",
+"image_id": "2398260",
+"question": "What color is the floor?",
+"answer_value": "gray",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "floor",
+"value": "gray"
+},
+"kind": "vl",
+"image": "gqa_img/2398260.jpg"
+},
+{
+"id": "05840476",
+"image_id": "2341516",
+"question": "Which color is the floor?",
+"answer_value": "brown",
+"cluster": "floor",
+"fact": {
+"kind": "colour",
+"target": "floor",
+"value": "brown"
+},
+"kind": "vl",
+"image": "gqa_img/2341516.jpg"
+},
+{
+"id": "14297359",
+"image_id": "2412316",
+"question": "What color is the nose?",
+"answer_value": "black",
+"cluster": "nose",
+"fact": {
+"kind": "colour",
+"target": "nose",
+"value": "black"
+},
+"kind": "vl",
+"image": "gqa_img/2412316.jpg"
+}
+],
+"source": {
+"dataset": "lmms-lab-encoder/GQA",
+"revision": "a6e72d6e1b912da88af8b2f9eba05d5ea8ec2dd8",
+"instructions": "train_balanced_instructions",
+"scene_graphs": "train_sceneGraphs.json db9de9f9ec49336e",
+"rule": "phase22.draw_p1(seed=22): half 0, amendment 2 unique-object colour filter",
+"qualifying_images": 7337
+}
+}
