@@ -2,7 +2,7 @@
 
 Code, items, pre-registration and per-item outputs for:
 
-> Lakshmi Chakradhar Vijayarao. *The Join String in Injected-Reasoning Studies: Effects on Recovery in Four Thinking Models, and a Reporting Rule.* Preprint, 2026. DOI: (added when posted)
+> Lakshmi Chakradhar Vijayarao. *The Join String in Injected-Reasoning Studies: Effects on Recovery in Four Thinking Models, and a Reporting Rule.* Preprint, 2026. DOI: [10.5281/zenodo.25671558](https://doi.org/10.5281/zenodo.25671558)
 
 **The question.** Studies of recovery from injected errors place a false statement at the start of a reasoning model's thinking block. The chat template ends the opener with `<think>` plus a newline, and the statement can be joined to it in more than one way:
 - **native** keeps the newline;
